@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+    integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+    integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<style>
+  /* Imports */
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500&display=swap');
+
+  /* Define variables */
+  :root {
+    --main-col: #000000;
+  }
+
+  .card-title {
+    background-color: #BCFF00;
+  }
+
+  .card {
+    border: 2px solid #BCFF00;
+    background-color: #000000;
+    border-radius: 10px;
+  }
+
+  /* Change selection Color */
+  ::selection {
+    color: #BCFF00;
+    background: var(--main-col);
+  }
+
+  .allpage {
+    display: flex;
+  }
+
+  /* Remove margins and paddings on every element initally */
+  * {
+    margin: 0px;
+    padding: 0px;
+  }
+
+  /* .sidebar
+{
+  height:100vh;
+  width:250px;
+  background-color:#252627;
+} */
+
+  .menu {
+    user-select: none;
+    display: flex;
+    justify-content: space-around;
+    width: 250px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    color: #252627;
+    background: #BCFF00;
+
+    transition-duration: 0.3s;
+  }
+
+  .menu:hover {
+    background-color: var(--main-col);
+    color: #BCFF00;
+    cursor: pointer;
+  }
+
+
+
+
+  /* Container for all Pages */
+
+
+  /* Container for single page */
+  .page {
+    width: calc(100% - 250px);
+    padding: 50px;
+    animation: fadein 0.3s 1 ease-out;
+  }
+
+  /* Style for permalinks */
+  a {
+    color: var(--main-col);
+  }
+
+  /* Fade in animation */
+  @keyframes fadein {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    to {
+      transform: translateY(0px);
+    }
+  }
+
+  /* Add margin to every element in a page */
+  .page * {
+    /* margin: 10px; */
+    padding-top: 0;
+    /* Remove padding on the top side */
+  }
+  .ali{
+    height: 430px !important;
+}
+
+  .menu * {
+
+    transform: translateX(0px);
+    transition-duration: 0.3s;
+  }
+
+  /* Translate the menu text to the right on hover */
+  .menu:hover>* {
+    transition-duration: 0.3s;
+    transform: translateX(20px);
+  }
+
+  /* Disable and enable arrow on hover */
+  .menu>i {
+    opacity: 0;
+  }
+
+  /* Regular styles */
+
+  /* Media query for phones */
+
+
+/* --------------------------------GenderPayGap----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#GenderPayGap {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#GenderPayGap h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#GenderPayGap input[type="checkbox"],
+#GenderPayGap img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------ModernSlaveryStatement----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#ModernSlaveryStatement {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#ModernSlaveryStatement h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#ModernSlaveryStatement input[type="checkbox"],
+#ModernSlaveryStatement img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------OurCOVID-19Response----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#OurCOVID-19Response {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#OurCOVID-19Response h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#OurCOVID-19Response input[type="checkbox"],
+#OurCOVID-19Response img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+
+/* --------------------------------CounterfeitProductsPolicy----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#CounterfeitProductsPolicy {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#CounterfeitProductsPolicy h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#CounterfeitProductsPolicy input[type="checkbox"],
+#CounterfeitProductsPolicy img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------about----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#about {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#about h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#about input[type="checkbox"],
+#about img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+
+
+.kl{
+  margin-left: 250px;
+}
+  .menu:hover>i {
+    opacity: 1;
+  }
+  
+  /* Translate the arrow logo right on click */
+  .menu:active>i {
+    margin-left: 10px;
+  }
+
+  .paragraph {
+    color: #BCFF00;
+  }
+
+
+  body {
+    /*   Add imported font */
+    font-family: 'DM Sans', sans-serif;
+
+    /*   Set colors for checkboxes, inputs, etc */
+    accent-color: var(--main-col);
+  }
+
+  /* Style for website title */
+  .title {
+    user-select: none;
+    color: white;
+    padding: 20px;
+  }
+
+  .navbar {
+    background-color: #bcff00;
+  }
+
+  .buy {
+    color: #bcff00;
+    background-color: #000000;
+  }
+
+  .khuram {
+    margin-left: 250px !important;
+    margin-top: -570px;
+  }
+
+  /* ------------------------------- */
+  .tit {
+    color: #ffffff;
+    font-size: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .khuram {
+      margin-left: 0 !important;
+      margin-top: 0px;
+    }
+
+    .allpage {
+      margin-top: 60PX;
+    }
+
+    .allpage .about-link {
+      position: static;
+      /* Reset position */
+      margin-left: auto;
+      /* Set margin-left to auto to push to the right */
+      display: block;
+      /* Ensure it's a block-level element */
+      text-align: right;
+      /* Align the content to the right */
+
+    }
+
+    @media (max-width: 576px) {
+    .ml-5-sm {
+      margin-left: 0 !important;
+    }
+    .col-md-12.ml-5 {
+      margin-left: 0 !important;
+    }
+    .img-fluid {
+      width: 100px; /* Adjust image width for smaller screens */
+    }
+    .d-flex.kl {
+      flex-direction: column; /* Stack buttons vertically on smaller screens */
+      align-items: center; /* Center-align buttons */
+    }
+    .btn {
+      margin-bottom: 5px; /* Add margin between buttons */
+    }
+  }
+    .uk {
+      margin-top: -50px;
+      /* Example of setting a negative margin on the top side */
+    }
+
+    .ma {
+      margin-top: 30px;
+    }
+  }
+
+  /* Regular styles */
+
+  /* Media query for phones */
+  @media only screen and (max-width: 600px) {
+    .image-container {
+      /* Adjust styles for smaller screens */
+      max-width: 100%;
+      /* Optionally, limit the container's width on small screens */
+    }
+
+
+    .allpage {
+      display: inline;
+
+    }
+
+    .allpage {
+      width: 80%;
+      /* Set the width of the container */
+      max-width: 1200px;
+      /* Optionally, set a maximum width */
+      margin: 0 auto;
+      /* Center the container horizontally */
+    }
+ 
+
+/* Media query for smaller screens (phones) */
+@media screen and (max-width: 767px) {
+  .btn {
+    width: 100%; /* Take full width on smaller screens */
+    font-size: 20px; /* Adjust font size for smaller screens */
+    /* Any other adjustments for smaller screens */
+  }
+}
+    .image-container img {
+      /* Adjust image styles for smaller screens */
+      /* For example, you could remove the inline styles here if needed */
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Additional responsive styles as needed */
+  }
+/* Default height for the card */
+/* .card {
+  height: 380px;
+} */
+
+/* Media query for phones (adjust the max-width as needed) */
+@media screen and (max-width: 767px) {
+  .card {
+    height: auto; /* or height: unset; to remove the specified height */
+  }
+}
+
+  /* Default styles */
+  .form-content {
+      width: 80%;
+      border: 2px solid black;
+      border-radius: 8px;
+      padding: 3%;
+      border: 1px solid #101111;
+      margin-bottom: 2%;
+      background-color: #bcff00;
+  }
+  
+  .form-control {
+      border-radius: 8px;
+      border: #000 solid;
+      background-color: #bcff00;
+  }
+  
+  .btnSubmit {
+      border: none;
+      border-radius: 1.5rem;
+      padding: 1%;
+      width: 100%;
+      cursor: pointer;
+      background: #000000;
+      color: #fff;
+  }
+  
+  label {
+      font-size: 17px;
+      font-weight: bold;
+  }
+  
+  /* Media query for smaller screens (phones) */
+  @media (max-width: 576px) {
+      .form-content {
+          width: 90%; /* Adjust width for smaller screens */
+          padding: 5%; /* Increase padding for better spacing on smaller screens */
+          font-size: 14px; /* Decrease font size for better readability */
+          margin-left: 20px;
+          margin-top: 90px;
+      }
+  
+      .form-control {
+          /* Adjust any other necessary styles for form controls */
+      }
+  
+      .btnSubmit {
+          /* Adjust any other necessary styles for the submit button */
+      }
+  
+      label {
+          font-size: 14px; /* Decrease label font size for smaller screens */
+      }
+  }
+  .custom-width {
+        width: 300px; /* Set your desired width */
+    }
+      /* Add media query for phones */
+      @media (max-width: 767px) {
+        .register-form .form-group {
+            margin-bottom: 15px;
+        }
+        .register-form .custom-width {
+            width: 100%; /* Adjust button width for smaller screens */
+        }
+    }
+</style>
+
+<body>
+  <!-- --------------------------NAVBAR-------------------- -->
+  <div class="fixed-top ">
+
+    <nav class="navbar navbar-dark  justify-content-start ">
+      <!-- Button with custom icon -->
+      <!-- Button to toggle the sidebar -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent"
+        aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span><img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_hamburger%20button_.png?updatedAt=1703450312673" alt=""></span>
+      </button>
+
+      <!-- Collapsible sidebar content -->
+      <div class="collapse  " id="navbarToggleExternalContent">
+        <div class=" p-4 position-fixed"
+          style="left: 0; top: 0; bottom: 0; width: 300px;background-color: #ffffff; color: #000000; height: 66vh; border-radius: 5px;">
+          <button class="close-button" style="float: right" ;><i class="bi bi-x-lg"></i></button>
+          <!-- Close button inside the sidebar -->
+          <h5 class=" h4">Menu</h5>
+          <hr />
+          <h5 style="font-size: 25px;" class=" text-center h4">sell</h5>
+          <hr />
+          <a href="/qcl.html" class="about-linkk">
+            <h5 class="">About Us</h5>
+          </a>
+
+          <h5 class=" ">Find a Store</h5>
+
+          <h5 class=" ">Support</h5>
+          <h5 class="">Careers</h5>
+          <h5 class=" "> Franchising</h5>
+
+
+
+
+        </div>
+      </div>
+
+
+      <a href="/index.html" class="about-link uk"><img class="ml-5" src="/image/logo.png" alt="" width="30%"></a>
+      <div class="col text-center">
+        <h1 class="tit">Quick Cash Leicester</h1>
+      </div>
+      <div class="text-center mr-5 lb">
+        <a href="/singinform.html" class="about-link"> <img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_user_.png?updatedAt=1703450430632" alt="" width="30px">
+          <h5 class="fs-1">Sign in</h5>
+        </a>
+      </div>
+
+    
+
+    </nav>
+  </div><br><br />
+  <br />
+  <!-- ------------------------------- -->
+  <section style="background-color: #000000;">
+
+    <div class="allpage  ">
+
+      <div id="sidebar" class="sidebar  " styl>
+        <h1 class="title " style="background-color: #BCFF00 ; color: black; ">Support</h1>
+      </div>
+
+
+
+
+
+
+
+
+<!-- ----------------------ModernSlaveryStatement--------------------- -->
+      <div id="ModernSlaveryStatement" class="page" style="color: #BCFF00;">
+        <h1>Modern Slavery Statement</h1>
+        <h4>Introduction</h4>
+        <p>This statement is made pursuant to section 54 of the Modern Slavery Act 2015. It constitutes QCL slavery and human trafficking statement for the financial year ended 31 December 2018.</p>
+        <h4>Our Organization</h4>
+        <p>QCL was founded in London in 1992. We have stores in the UK, Spain, Ireland, India, Australia, Portugal, Netherlands, Mexico, Poland and Canarias.</p>
+        <p>We buy, sell and exchange a range of technology and entertainment products including mobile phones, video games, DVDs and Blu-ray movies, computers, digital electronics, TVs and monitors, and music CDs.</p>
+        <p>We have more than 700 stores worldwide and we are growing.</p>
+       <h4>
+        Our Supply Chain</h4>
+        <p>As a second hand trade company our supply chain is the customer. We do however work with third party companies who act as a support service to our needs.</p>
+        <h4>Policies</h4>
+        <p>https://dev-portal.cex.webuy.dev/transfer-group-managerAs an expanding business, we are in the process of reviewing our policies in order to make sure that our third parties understand our expectations with regards to human rights across all areas of our supply chain.</p>
+        <p>QCL actively encourages employees to report any activity that they believe is in breach of company human rights standards, for this we have a whistleblowing procedure in place to report any concerns about the way we and our third parties perform our tasks.</p>
+        <h4>Due Diligence and Risk Assessment</h4>
+        <p>QCL is fortunate that out supply is from the general public, but we still use support services to assist with the day to day running of our business. Many of these parties already have robust Due Diligence measures in place.</p>
+        <p>As part of the ongoing improvement to QCL policies and standards, we are ensuring that we have a more comprehensive approach to risk assessment and identification of risk. In 2018 we made substantial improvements to our compliance department to assist in reviewing policies and procedures belonging to ourselves and to our third parties.</p>
+        <p>Where applicable we visit our third parties to ensure their working conditions, policies and procedures are up to an excellent standard. Given the geographical location of some of our third parties, we are committed to understanding our relationships better by ensuring transparency with strong working contracts.</p>
+        <h4>Measurement of Effectiveness</h4>
+        <p>CEX will continue to monitor our third party support services both existing and new. Should any instances of non-compliance with the Act arise in relation to any of our third parties then this will be reviewed.</p>
+
+      </div>
+<!-- ---------------------------------Store specific help-------------------------- -->
+      <div id="OurCOVID-19Response" class="page" style="color: #BCFF00;">
+        <h1>Help with regards to our Stores</h1>
+        <ul class="ml-3">
+            <li>General Questions</li>
+            <li>Product Questions</li>
+            <li>Membership Requirements</li>
+            <li>Miscellaneous Questions</li>
+        </ul>
+      <h3>General Questions</h3>
+      <h5>How can I find my nearest store?</h5>
+      <p>Head here and pop in your town or postcode into the search box under 'Find your nearest UK CeX store'.</p>
+      <h5>Where do I find the opening hours?</h5>
+      <p>Opening hours can be found at the bottom of each dedicated store page.</p>
+      <h5>Can I return from one store to another store?</h5>
+      <p>Of course. All our stores accept returns from other CeX stores.</p>
+      <h5>How can I tell if the item I want is in my local CeX shop?</h5>
+      <p>Type the name of your product in the search bar and refine your search by selecting your local store using ‘A specific store’s stock’ drop down box, under "By Availability" on the right of the page.</p>
+      <p>The goods I want are not in my local store, how can I get them?CeX are online at webuy.com, so you can get what you want delivered right to your door.</p>
+      <h5>Is the stock on the website accurate?</h5>
+      <p>Yes it is! Pop down there before someone else gets their mitts on it.</p>
+      <h5>How can I find out more about the goods I’m thinking of buying?</h5>
+      <p>Check the product description of the item for more information.</p>
+      <h5>What do I need to sell goods to a CeX?</h5>
+      <p>Become a member, it's free & easy! Check out our Membership Requirements here</p>
+      <h5>Where can I find the phone number for my local CeX store?</h5>
+      <p>Unfortunately store phone numbers are for internal use only but please contact us with any questions you may have. If you are looking for live stock levels you can use our website.</p>
+      </div>
+<!-- ---------------------------------------elp with Selling an item to QCL------------------- -->
+      <div id="CounterfeitProductsPolicy" class="page" style="color: #BCFF00;"> 
+        <h1>Help with Selling an item to QCL</h1>
+       <ul class="ml-3">
+        <li>General</li>
+        <li>Order tracking</li>
+        <li>Overdue Delivery</li>
+        <li>Returns policy</li>
+        <li>Cancelling an Order</li>
+        <li>Products</li>
+       </ul>
+       <h4>General</h4>
+       <h6>Are your products new or second hand?</h6>
+       <p>All products are second hand unless stated. Hello good Karma.</p>
+       <h6>Is there a warranty on items that I buy from QCL?</h6>
+       <p>Yes, for your peace of mind, CeX offer a 24-month warranty* (on all items purchased on or after 14th Nov 2015) on all products excluding consumables.</p>
+       <h6>Is there a limit to how much I can buy?</h6>
+       <p>Yes, you can buy up to 2 of any 1 item, and your basket can have up to 50 items in total.</p>
+       <h6>Are the quantities available to buy online live?</h6>
+       <p>Yes, the stock and prices shown are live.</p>
+      </div>
+<!-- ---------------------------------Contact--------------------- -->
+      <div id="about" class="page">
+        <div class="container register-form pt-5 mr-3">
+          <div class="form">
+              <div class="form-content">
+                  <h1>Contact</h1>
+                  <div class="row pt-4">
+                      <div class="col-md-6">
+                          <div class="form-group">
+                              <label for="FirstName">Your Name</label>
+                              <input type="text" class="form-control" placeholder="First name" value=""/>
+                          </div>
+                          <div class="form-group">
+                              <label for="EnquiryType">Type of enquiry</label>
+                              <input type="text" class="form-control" placeholder="Email Address" value=""/>
+                          </div>
+                      </div>
+                      <div class="col-md-6">
+                          <div class="form-group">
+                              <label for="YourEmail">Your e-mail address</label>
+                              <input type="text" class="form-control" placeholder="Last name" value=""/>
+                          </div>
+                      </div>
+                  </div>
+                  <div class="form-group">
+                      <label for="Subject">Subject</label>
+                      <input type="text" class="form-control" placeholder="Subject" value=""/>
+                  </div>
+                  <div class="form-group">
+                      <label for="Message">Message</label>
+                      <textarea class="form-control" rows="3"></textarea>
+                  </div>
+                  <hr>
+                  <h4 class="font-weight-bold">Visit us</h4>
+                  <p>If you want to speak to us in person, you can use our Store Finder and visit us in one of our stores.</p>
+                  <p>If you wish to write to us, our postal address is below:</p>
+                  <address>
+                      6 HANNAM COURT<br>
+                      CHARLES STREET<br>
+                      LEICESTER<br>
+                      ENGLAND<br>
+                      LE1 3FS
+                  </address>
+                  <div class="d-flex justify-content-center">
+                      <button type="button" class="btn btn-lg text-white custom-width p-2" style="background-color: #000;">Send Your Message</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+      
+       
+      
+       
+      </div>
+
+    </div>
+  </section>
+  <div class="" style=" background-color: #000;">
+    <!-- ----------------------------------------footer--------------------------------------- -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-md-4">
+          <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+      </div>
+  </div>
+    <footer class="bg-body-tertiary    container text-lg-start" style="color: #bcff00;border-top: #bcff00 solid; border-bottom: #bcff00 solid;">
+      <!-- Grid container -->
+      <div class="container p-4">
+        <!--Grid row-->
+        <div class="row">
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0" >
+            <h5 class="text-uppercase">About</h5>
+    
+            <ul class="list-unstyled mb-0" >
+              <li>
+                <a href="/khuram.html" style="color: #bcff00;" > About Us  </a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;" >Sell an item</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Careers</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Franchising</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">CeX Blog</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Press</a>
+              </li>
+            </ul>
+          </div>
+          <!--Grid column-->
+    
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+            <h5 class="text-uppercase mb-0">Support</h5>
+    
+            <ul class="list-unstyled">
+              <li>
+                <a href="#!" style="color: #bcff00;">Find a store</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Contact Us</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">FAQ</a>
+              </li>
+             
+            </ul>
+          </div>
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+            <h5 class="text-uppercase">Legal</h5>
+          
+            <ul class="list-unstyled mb-0" style="display: flex; flex-direction: column; justify-content: flex-start;">
+              <li>
+                <a href="#!" style="color: #bcff00;">Terms and Conditions</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Cookies Policy</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Privacy Policy</a>
+              </li>
+            </ul>
+          </div>
+          
+          
+          <!--Grid column-->
+    
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0 d-flex justify-content-center align-items-center">
+          
+          
+            <ul class="list-inline social-icons">
+              <li class="list-inline-item">
+                <a href="#!" style="color: #bcff00;">
+                  <img src="https://png.pngtree.com/png-clipart/20230401/original/pngtree-three-dimensional-instagram-icon-png-image_9015419.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+                
+              </li>
+              <li class="list-inline-item">
+                <a href="#!" style="color: #bcff00;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/1024px-2021_Facebook_icon.svg.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#!" style="color: #bcff00;">
+                  <img src="https://cdn-icons-png.flaticon.com/512/4138/4138134.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#!" class="text-body">
+                  <img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_twitter-512.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+              </li>
+            </ul>
+          </div>
+          
+          
+          <!--Grid column-->
+        </div>
+        <!--Grid row-->
+      </div>
+      <!-- Grid container -->
+    
+      <!-- Copyright -->
+      <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+        Designed by Website Access 
+        <a class="text-white" href="https://mdbootstrap.com/" >:  All rights reserved Quick Cash Leicester 2023. ©</a>
+      </div>
+   
+      <!-- Copyright -->
+    </footer>
+    <div class="row justify-content-center">
+      <div class="col-md-2 pb-4">
+          <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+      </div>
+  </div>
+</div>
+  <script>
+    /*
+*   SIDEBAR V2
+*   Written by Vardan Petrosyan
+*   https://github.com/Vardan2009
+*/
+
+    // Create Menu Class
+    class Menu {
+      //Constructor for Menu class
+      constructor(_name, _activateID, _fa) {
+        this.name = _name;
+        this.activateID = _activateID;
+        this.fa = _fa;
+      }
+      //Return an HTML element representation of the Menu
+      GetHTMLElement = function () {
+        var element = document.createElement("div");
+        element.className = "menu";
+        var p = document.createElement("p");
+
+        var iT = document.createElement("i");
+        iT.className = this.fa;
+        p.appendChild(iT);
+
+        p.innerHTML += " " + this.name;
+        var i = document.createElement("i");
+        i.className = "fa-solid fa-arrow-right";
+        element.appendChild(p);
+        element.appendChild(i);
+        return element;
+      };
+    }
+
+    //Define arrays for menus and pages
+    var menus = [];
+    var pages = [];
+
+    //function for initializing, populating menu and page arrays
+    function populateMenus() {
+   
+      
+        
+        menus.push(new Menu("Store specific help"));
+      menus.push(new Menu("Modern Slavery Statement"));
+      menus.push(new Menu("Help with Selling an item.."));
+      menus.push(new Menu("Contact"));
+
+
+
+
+      
+      pages.push(document.getElementById("about")); 
+      pages.push(document.getElementById("OurCOVID-19Response"));
+      pages.push(document.getElementById("ModernSlaveryStatement"));
+      pages.push(document.getElementById("CounterfeitProductsPolicy"));
+      
+      
+
+    }
+
+    //Call functions and open first page
+    populateMenus();
+    displayUpdatedMenus();
+    open(0);
+
+
+    //update and render menus
+    function displayUpdatedMenus() {
+      var sidebarElement = document.getElementById("sidebar");
+      var sidebarMenus = sidebarElement.querySelectorAll(":scope > .menu");
+      for (let i = 0; i < sidebarMenus.length; i++) {
+        sidebarMenus[i].remove();
+      }
+      for (let i = 0; i < menus.length; i++) {
+        var element = menus[i].GetHTMLElement();
+        sidebarElement.appendChild(element);
+        element.addEventListener("click", function () {
+          open(i);
+        });
+      }
+    }
+
+
+    //function for opening page on menu click
+    function open(index) {
+      for (let i = 0; i < pages.length; i++) {
+        pages[i].style.display = "none";
+      }
+      pages[index].style.display = "block";
+
+    }
+
+  </script>
+  <script>
+    $(document).ready(function () {
+      // Toggle the sidebar on button click
+      $(".navbar-toggler").click(function () {
+        $("#navbarToggleExternalContent").collapse('toggle');
+      });
+
+      // Close the sidebar when clicking the close button inside
+      $(".close-button").click(function () {
+        $("#navbarToggleExternalContent").collapse('hide');
+      });
+
+      // Close the sidebar when clicking anywhere outside the sidebar
+      $(document).on('click', function (e) {
+        if (!$(e.target).closest('#navbarToggleExternalContent').length &&
+          !$(e.target).is('.navbar-toggler')) {
+          $('#navbarToggleExternalContent').collapse('hide');
+        }
+      });
+
+      // Prevent closing the sidebar when clicked inside
+      $('#navbarToggleExternalContent').on('click', function (e) {
+        e.stopPropagation();
+      });
+    });
+  </script>
+</body>
+
+</html>

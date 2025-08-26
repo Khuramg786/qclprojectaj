@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+</head>
+<style>
+.buy{
+    color: #bcff00;
+    background-color: #000000;
+  }
+
+/* Style for website title */
+.title
+{
+  user-select: none;
+  color:white;
+  padding:20px;
+}  a {
+  text-decoration: none !important; /* Remove underline */
+}
+.navbar{
+        background-color: #bcff00;
+    }
+    .about-link h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+.about-linkk h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+
+.about-linkk:hover h5 {
+  color: #bcff00; /* Change background color on hover */
+}
+/* ---------------- */
+
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+/* For screens smaller than 768px (typical phone screens) */
+@media (max-width: 768px) {
+  .upper-section {
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center align items */
+    text-align: center; /* Center text */
+  }
+  
+.ali{
+    justify-content: center !important;
+    align-items: center;
+}
+.leads{
+    width: 100% !important;
+}
+  .mobile-pic {
+    margin-bottom: 20px; /* Add space between the elements */
+  }
+  .leads{
+    width: 10%;
+  }
+
+  .mobile-specs {
+    text-align: center; /* Center text */
+    margin-right: 0; /* Remove right margin */
+  }
+  
+  /* Adjust specific styles as needed for smaller screens */
+  .mobile-pic img {
+    width: 100%; /* Make the image fill its container */
+  }
+}
+@media (max-width: 576px) {
+    .search-box {
+        margin-left: 0;
+        text-align: center; /* Center-align contents on smaller screens */
+    }
+   .smcarde {
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    /* margin-left: 50px; */
+}
+.tit{
+  color: #ffffff;
+font-size: 20px;
+}
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+}
+</style>
+<body>
+  <!-- ------------------------------Navbar  start---------------- -->
+  <div class="fixed-top ">
+     
+    <nav class="navbar navbar-dark   justify-content-start ">
+       <!-- Button with custom icon -->
+<!-- Button to toggle the sidebar -->
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+<span><img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_hamburger%20button_.png?updatedAt=1703450312673" alt=""></span>
+</button>
+
+<!-- Collapsible sidebar content -->
+<div class="collapse  " id="navbarToggleExternalContent" >
+<div class=" p-4 position-fixed" style="left: 0; top: 0; bottom: 0; width: 300px;background-color: #ffffff; color: #000000; height: 66vh; border-radius: 5px;">
+<button class="close-button" style="float: right";><i class="bi bi-x-lg"></i></button> <!-- Close button inside the sidebar -->
+<h5 class=" h4">Menu</h5><hr/>
+<h5  style="font-size: 25px;" class=" text-center h4">sell</h5>
+<hr/>
+<a href="/qcl.html" class="about-linkk">
+  <h5 class="">About Us</h5>
+</a>
+
+<h5  class=" ">Find a Store</h5 >
+
+<h5  class=" ">Support</h5 >
+<h5  class="">Careers</h5 >
+<h5  class=" ">  Franchising</h5 >
+
+
+
+
+</div>
+</div>
+
+
+<a href="/index.html" class="about-link uk"><img class="ml-5" src="/image/logo.png" alt="" width="30%"></a>
+            <div class="col text-center">
+                <h1 class="tit">Quick Cash Leicester</h1>
+            </div>
+            <div class="text-center mr-5 lb">
+              <a href="/singinform.html"  class="about-link">  <img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_user_.png?updatedAt=1703450430632" alt="" width="30px">
+            <h5 class="fs-4">Sign in</h5></a> 
+            </div>
+            
+           
+            
+        </nav>
+    </div>
+    <br><br/><br/>
+
+    <div style="background-color: #000;"  class="ali">
+        <div class="container">
+            <div class="upper-section text-white py-5 d-flex justify-content-between p-4">
+                <!-- Just Mobile Pic -->
+                <div class="mobile-pic p-5 " style="border: 1px solid #BCFF00; border-radius: 13.794px;">
+                    <img src="/image/slider/samsung-galaxy-z-fold-5-icy-blue-removebg-preview (1).png" width="250px">
+                </div>
+
+                <!-- Specifications -->
+                <div class=" col-md-6 mobile-specs mt-5 me-5">
+                    <p class="small" style="color: #BCFF00;">Android Phones</p>
+                    <h2 style="color: #BCFF00;">Samsung Galaxy Z Fold5 1TB Cream, Unlocked A </h2>
+                    <p class="text-dark fw-bold leads ps-3 w-25 my-3"
+                        style="background: #BCFF00; border-radius: 5.808px;">&nbsp;&nbsp;<img src="/image/🦆 icon _heart_.png">
+                        Favourite</p>
+                    <p class="my-3 fw-bold" style="color: #BCFF00;">Tell us more</p>
+                    <div class="cash d-flex justify-content-between" style="color: #BCFF00;">
+                        <p class="leads">Cash</p>
+                        <p class="leads">£652.00</p>
+                    </div>
+                    <div class="voucher d-flex justify-content-between" style="color: #BCFF00;">
+                        <p class="leads">Vouchers</p>
+                        <p class="leads">£816.00</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="color: #BCFF00;">
+
+            <div class="color" style="color: #BCFF00;">
+
+                <div class="product-detail-sepcification">
+                    <h4 class="my-5 fw-bold leads">Product Details</h4>
+                    <h4 class="specs">Specification</h4>
+                    <ul class="mt-3">
+                        <li> <span class="fw-bold">Manufacturer:</span> Samsung</li>
+                        <li> <span class="fw-bold">Phone Model:</span>   Galaxy Z Fold5</li>
+                        <li> <span class="fw-bold">Network:</span> Unlocked</li>
+                        <li> <span class="fw-bold">Grade:</span> A</li>
+                        <li> <span class="fw-bold">Capacity:</span> 1TB</li>
+                        <li> <span class="fw-bold">Main Colour:</span> purple</li>
+                        <li> <span class="fw-bold">OS:</span> Android</li>
+                        <li> <span class="fw-bold">Physical Sim Slots:</span> 1</li>
+                    </ul>
+                </div>
+
+                <div class="product-desc">
+                    <h4 class="my-5">Product Description</h4>
+                    <h6 class="fw-bold">The 7.6 inches Main Display</h6>
+                    <p class="leads">Unfold a stunning, immersive screen - reimagined to bring you gaming like never before, cinematic viewing wherever you are and PC-style productivity - all on a tablet-sized device.</p>
+
+                    <h6 class="fw-bold">The Samsung light, compact The Samsung Galaxy Z Fold yet
+                    </h6>
+                    <p class="leads">The laws of physics have nothing on this levelled-up design. Galaxy Z Fold5 lives up to its name by folding closed, making a massive screen implausibly pocketable.
+
+                        Open it up, fold it shut or flex to the perfect angle. The redesigned Flex Hinge is a technical marvel that bends to your will.</p>
+
+                    <h6 class="fw-bold">Slim, lighter and more portable than ever</h6>
+                    <p class="leads">The Samsung Galaxy Z trimmed down the form factor, giving you a tighter grip on what you love without sacrificing an ounce of power.
+
+                    </p>
+
+                    <h6 class="fw-bold">Your multitasking secret weapon/h6>
+                    <p class="leads">The multitasking experience on a The Samsung Galaxy smartphone yet lets you keep three windows on one screen, so you can stream, shop, browse and play more.
+
+                        The task bar holds up to twelve apps at once - now keeping four of your recent - so you can effortlessly swap between the ones you like to use the most.</p>
+
+                    <h6 class="fw-bold">The 50MP MVP</h6>
+                    <p class="leads">Not just an advanced camera system, this unique form factor featuring two expansive displays allows you to set up your phone like a mobile studio, complete with 30x Space Zoom. So you can shoot, reshoot, zoom and edit with a whole level of creative freedom.</p>
+
+                    <h6 class="fw-bold">Dual Preview puts your subject in contro</h6>
+                    <p class="leads">Unfold Galaxy Z Fold5 to show your subject exactly what you're seeing in the viewfinder. This way, they can adjust their pose and fix their hair to look their best.</p>
+
+                    <h6 class="fw-bold">Balanced and bright in low light</h6>
+                    <p class="leads">Unfold to the Main Screen and capture the high resolution night photos you've always dreamed of stunning low-light photography that captures each moment with colour and clarity.</p>
+
+                    <h6 class="fw-bold">Multiple exposures One picture-perfect outcome</h6>
+                    <p class="leads">Download Expert RAW to shoot and finesse your photography like a pro. Explore easy-to-use special effects, like Multiple Exposure. Shoot and blend up to nine photos into a layered work of art. And in Flex Mode, Galaxy Z Fold5 becomes its own tripod steady and hands-free.</p>
+
+                    <h6 class="fw-bold">Control more screens at once with Multi control
+                    </h6>
+                    <p class="leads">Enjoy seamless device collaboration. Multi control lets you use a keyboard and mouse across devices like your Galaxy Z Fold5 and Galaxy Tabs, making it even easier to copy and paste or drag and drop. Your tablet can even double as a second screen, to make your portable work space even more efficient.</p>
+                </div>
+
+
+                <h4 class="tech-detail my-5">Technical Details:</h4>
+                <h6 class="fw-bold">Network:</h6>
+                <li class="leads">2G Network GSM Quad-band (850/900/1800/1900)</li>
+                <li class="leads">3G Network UMTS Penta-band (850/900/1700(AWS)/1900/2100)
+                </li>
+                <li class="leads">4G Network LTE </li>
+                <li class="leads">5G Network</li>
+
+
+                <h6 class="fw-bold mt-4">Display:</h6>
+                <li class="leads">7.6 inches, 1812 x 2176 pixels, QXGA+, Foldable Dynamic AMOLED 2X ,16M colors</li>
+                <li class="leads">120Hz refresh rate </li>
+                <li class="leads">6.2 inches, 904 x 2316 pixels, Dynamic AMOLED 2X cover display
+                </li>
+                <li class="leads">23.1:9 aspect ratio</li>
+                <li class="leads">Corning Gorilla Glass Victus 2</li>
+
+
+                <h6 class="fw-bold mt-4">Memory:</h6>
+                <li class="leads">1TB internal memory</li>
+                <li class="leads">12GB RAM</li>
+                <li class="leads">UFS 4.0</li>
+
+                <h6 class="fw-bold mt-4">Data:</h6>
+                <li class="leads">Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Dire</li>
+                <li class="leads">Bluetooth 5.3 with A2DP, LE and aptX HD</li>
+                <li class="leads">GPS with Glonass, Beidou, Galileo and QZSS support</li>
+                <li class="leads">NFC</li>
+                <li class="leads">FM radio</li>
+                <li class="leads">USB Type-C v3.2, OTG</li>
+
+
+                <h6 class="fw-bold mt-4">Camera:</h6>
+                <li class="leads">Triple (50, 10, 12) MP</li>
+                <li class="leads">f/1.8, f/2.4, f/2.2 aperture</li>
+                <li class="leads">(23 wide, 12 ultrawide) mm focal length</li>
+                <li class="leads">(1.0, 1.12) µm pixel size</li>
+                <li class="leads">Dual Pixel phase detection autofocus</li>
+                <li class="leads">Optical Image Stabilization</li>
+                <li class="leads">LED flash, HDR, panorama modes</li>
+                <li class="leads">3x optical zoom</li>
+                <li class="leads">30x Digital zoom</li>
+                <li class="leads">8K@24fps, 4K@60fps, 1080p@60/240fps, 720p@960fps, HDR10+ video recording</li>
+                <li class="leads">4 MP secondary camera</li>
+                <li class="leads">f/1.8 aperture</li>
+                <li class="leads">26mm focal length</li>
+                <li class="leads">2.0 µm pixel size</li>
+                <li class="leads">4K@30/60fps, 1080p@30/60fps secondary video recording</li>
+                <li class="leads">10 MP cover screen camera</li>
+                <li class="leads">124mm focal length</li>
+                <li class="leads">1/3 inches sensor size</li>
+                <li class="leads">1.22µm pixel size</li>
+
+                <h6 class="fw-bold mt-4">Hardware:</h6>
+                <li class="leads">Qualcomm SM8550-AC Snapdragon 8 Gen 2 (4 nm) chipset</li>
+                <li class="leads">Single-core 3.36 GHz Cortex-X3, Dual-core 2.8 GHz Cortex-A715, Dual-core 2.8 GHz Cortex-A710 and Triple-core 2.0 GHz Cortex-A510 CPU</li>
+                <li class="leads">Adreno 740 GPU</li>
+
+                <h6 class="fw-bold mt-4">General:</h6>
+                <li class="leads">Android OS 13</li>
+                <li class="leads">Dual SIM</li>
+                <li class="leads">Accelerometer, Barometer, Fingerprint Sensor, Gyroscope, Geomagnetic, Hall, Light , Proximity Sensors</li>
+                <li class="leads">MP4, M4V, 3GP, 3G2, AVI, FLV, MKV, WEBM video player</li>
+                <li class="leads">MP3, M4A, 3GA, AAC, OGG, OGA, WAV, AMR, AWB, FLAC, MID, MIDI, XMF, MXMF, IMY, RTTTL, RTX, OTA, DFF, DSF, APE audio player</li>
+                <li class="leads">3.5mm jack</li>
+                <li class="leads">Stero speaker</li>
+                <li class="leads">Samsung DeX support</li>
+                <li class="leads">Samsung Pay support</li>
+                <li class="leads">Ultra Wideband support</li>
+                <li class="leads">154.9 x 129.9 x 6.1 mm (unfolded)</li>
+                <li class="leads">154.9 x 67.1 x 13.4 mm (folded)</li>
+                <li class="leads">253 g</li>
+
+                </div>
+
+            </div>
+            <br/><br/>
+    <div class="" style=" background-color: #000;">
+      <!-- ----------------------------------------footer--------------------------------------- -->
+      <footer class="bg-body-tertiary    container text-lg-start" style="color: #bcff00;border-top: #bcff00 solid; border-bottom: #bcff00 solid;">
+        <!-- Grid container -->
+        <div class="container p-4">
+          <!--Grid row-->
+          <div class="row">
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0" >
+              <h5 class="text-uppercase">About</h5>
+      
+              <ul class="list-unstyled mb-0" >
+                <li>
+                  <a href="/khuram.html" style="color: #bcff00;" > About Us  </a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;" >Sell an item</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Careers</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Franchising</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">CeX Blog</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Press</a>
+                </li>
+              </ul>
+            </div>
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-0">Support</h5>
+      
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#!" style="color: #bcff00;">Find a store</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Contact Us</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">FAQ</a>
+                </li>
+               
+              </ul>
+            </div>
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase">Legal</h5>
+            
+              <ul class="list-unstyled mb-0" style="display: flex; flex-direction: column; justify-content: flex-start;">
+                <li>
+                  <a href="#!" style="color: #bcff00;">Terms and Conditions</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Cookies Policy</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Privacy Policy</a>
+                </li>
+              </ul>
+            </div>
+            
+            
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0 d-flex justify-content-center align-items-center">
+            
+            
+              <ul class="list-inline social-icons">
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://png.pngtree.com/png-clipart/20230401/original/pngtree-three-dimensional-instagram-icon-png-image_9015419.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                  
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/1024px-2021_Facebook_icon.svg.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4138/4138134.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" class="text-body">
+                    <img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_twitter-512.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+              </ul>
+            </div>
+            
+            
+            <!--Grid column-->
+          </div>
+          <!--Grid row-->
+        </div>
+        <!-- Grid container -->
+      
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+          Designed by Website Access 
+          <a class="text-white" href="https://mdbootstrap.com/" >:  All rights reserved Quick Cash Leicester 2023. ©</a>
+        </div>
+     
+        <!-- Copyright -->
+      </footer>
+      <div class="row justify-content-center">
+        <div class="col-md-2 pb-4">
+            <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+        </div>
+    </div>
+  </div>
+        </div>
+        
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+        <script>
+          $(document).ready(function(){
+            // Toggle the sidebar on button click
+            $(".navbar-toggler").click(function(){
+              $("#navbarToggleExternalContent").collapse('toggle');
+            }); 
+        
+            // Close the sidebar when clicking the close button inside
+            $(".close-button").click(function(){
+              $("#navbarToggleExternalContent").collapse('hide');
+            });
+        
+            // Close the sidebar when clicking anywhere outside the sidebar
+            $(document).on('click', function(e) {
+              if (!$(e.target).closest('#navbarToggleExternalContent').length &&
+                  !$(e.target).is('.navbar-toggler')) {
+                $('#navbarToggleExternalContent').collapse('hide');
+              }
+            });
+        
+            // Prevent closing the sidebar when clicked inside
+            $('#navbarToggleExternalContent').on('click', function(e) {
+              e.stopPropagation();
+            });
+          });
+        </script>
+</body>
+
+</html>

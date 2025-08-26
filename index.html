@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="...">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+</head>
+<style>
+
+  
+@keyframes fade{
+    from{
+      opacity:0.4;
+    }
+    to{
+      opacity:1;
+    }
+  }
+  
+ 
+  
+  #slider{
+    margin:0 auto;
+    width:80%;
+    overflow:hidden;
+  }
+  
+  .slides{
+    overflow:hidden;
+    animation-name:fade;
+    animation-duration:1s;
+    display:none;
+  }
+  
+ 
+ 
+  
+  #dot{
+    margin:0 auto;
+    text-align:center;
+  }
+  /* .dot{
+    display:inline-block;
+    border-radius:50%;
+    background:#d3d3d3;
+    padding:8px;
+    margin:10px 5px;
+  }
+  
+  .active{
+    background:black;
+  } */
+  
+  @media (max-width:567px){
+    #slider{
+      width:100%;
+  
+    }
+  }
+  
+  #heading{
+    display:block;
+    text-align:center;
+    font-size:2em;
+    margin:10px 0px;
+  
+  }
+/* Default styles for controls */
+.carousel-controls {
+  position: relative;
+  
+  /* Other styles as needed */
+}
+
+.carousel-control-prev {
+    /* margin-top: 20px; */
+    margin-left: 1300px;
+  }
+.carousel-control-prev,
+.carousel-control-next {
+  /* Default styles for both prev and next controls */
+  width: 5%;
+  height: 10vh;
+}
+
+/* Media query for phones */
+@media (max-width: 576px) {
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 10%;
+    height: 8vh;
+    margin: 0;
+  }
+  
+  /* Adjust positioning for prev control */
+  .carousel-control-prev {
+    margin-top: 20px;
+    margin-left: 20px;
+  }
+  .carousel-control-prev {
+    /* margin-top: 20px; */
+    margin-left: 0px;
+  }
+  
+  /* Adjust positioning for next control */
+  .carousel-control-next {
+    margin-top: 20px;
+    margin-right: 20px;
+  }
+}
+
+/* Default styles for larger screens */
+.card-deck {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 120%;
+}
+
+/* Media query for smaller screens (e.g., phones) */
+@media (max-width: 768px) {
+    .card-deck {
+        margin-right: 0;
+        margin-left: 0;
+        flex-direction: column; /* Stack cards vertically */
+        align-items: center; /* Center-align cards */
+        width: 50%;
+    }
+    .card {
+        margin-bottom: 20px; /* Add some space between cards */
+    }
+
+}
+
+.search-box {
+    height: 7vh;
+    width: 90%; /* Adjust width for smaller screens */
+    max-width: 700px; /* Set a maximum width */
+    position: relative;
+    display: flex;
+    margin: auto;
+}
+
+/* Media query for smaller screens (e.g., phones) */
+@media (max-width: 576px) {
+    .search-box {
+        width: 90%; /* Adjust width for smaller screens */
+        height: auto; /* Allow height to adjust based on content */
+        max-width: none; /* Remove maximum width */
+        padding: 0 10px; /* Add padding as needed */
+        justify-content: center; /* Center content horizontally */
+        align-items: center; /* Center content vertically */
+    }
+}
+
+.row{
+margin-right: 0px;
+}
+
+.search-input {
+  width: 100%;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  padding: 15px 45px 15px 15px;
+  background-color: #eaeaeb;
+  color: #6c6c6c;
+  border-radius: 6px;
+  border:none;
+  transition: all .4s;
+}
+
+.search-input:focus {
+  border:none;
+  outline:none;
+  box-shadow: 0 1px 12px #b8c6db;
+  -moz-box-shadow: 0 1px 12px #b8c6db;
+  -webkit-box-shadow: 0 1px 12px #b8c6db;
+}
+
+.search-btn {
+  background-color: transparent;
+  font-size: 18px;
+  padding: 6px 9px;
+  margin-right:-45px;
+  border:none;
+  color: #6c6c6c;
+  transition: all .4s;
+  z-index: 10;
+}
+
+.search-btn:hover {
+  transform: scale(1.2);
+  cursor: pointer;
+  color: black;
+}
+.col p {
+    margin: 0; /* or padding: 0; */
+  }
+.search-btn:focus {
+  outline:none;
+  color:black;
+}
+.search-input {
+    padding-left: 50px; /* Adjust the padding as needed */
+    margin-left: 100px;
+}
+
+    .navbar{
+        background-color: #bcff00;
+    }
+    .navbar-toggler-icon {
+    background-color: #000000; /* Set the color to black */
+  }
+  .buy{
+    color: #bcff00;
+    background-color: #000000;
+  }
+  .main{
+    background-color: #bcff00;
+  }
+ 
+  .bu{
+    background-color: #bcff00;
+border: 2px solid black;
+  }
+  
+  .kh{
+    background-color: #000000!important;
+    border: 2px solid #bcff00;
+    color: #bcff00;
+    border-radius: 20px;
+  }
+  a {
+  text-decoration: none !important; /* Remove underline */
+}
+
+.search-box {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-input {
+            flex: 1;
+            margin-left: 10px; /* Adjust the spacing between icon and input */
+        }
+.about-link h5 {
+  text-decoration: none !important;
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+.about-linkk h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+
+.smcarde{
+  width: 1000px;
+}
+.u{
+  width: 100%;
+}
+.bordered-image {
+   border-radius: 5px ;
+        border: 3px solid black; /* Adjust the size and color as needed */
+        padding: 10px; /* Optional: Adds padding inside the border */
+    }
+.about-linkk:hover h5 {
+  color: #bcff00; /* Change background color on hover */
+}
+/* Adjust search box on smaller screens (phones) */
+@media (max-width: 576px) {
+    .search-box {
+        margin-left: 0;
+        text-align: center; /* Center-align contents on smaller screens */
+    }
+   .smcarde {
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    /* margin-left: 50px; */
+}
+.tit{
+  color: #ffffff;
+font-size: 20px;
+}
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+}
+.hh{
+  width: 130%;
+}
+@media (max-width: 767px) {
+    .gx-5 {
+      flex-wrap: wrap; /* Allow items to wrap onto new lines */
+      width: 100%; /* Adjust width to fit the screen */
+    }
+    .hh{
+  width: 100%;
+}
+    .col {
+      flex: 0 0 100%; /* Make each column take up the full width */
+      max-width: 50%; /* Ensure columns don't exceed the screen width */
+      margin-bottom: 20px; /* Add some space between columns */
+    }
+  }
+
+</style>
+<body>
+    <!-- ------------------------------Navbar  start---------------- -->
+    <div class="fixed-top ">
+     
+      <nav class="navbar navbar-dark   justify-content-start ">
+         <!-- Button with custom icon -->
+  <!-- Button to toggle the sidebar -->
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+  <span><img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_hamburger%20button_.png?updatedAt=1703450312673" alt=""></span>
+  </button>
+  
+  <!-- Collapsible sidebar content -->
+  <div class="collapse  " id="navbarToggleExternalContent" >
+  <div class=" p-4 position-fixed" style="left: 0; top: 0; bottom: 0; width: 300px;background-color: #ffffff; color: #000000; height: 66vh; border-radius: 5px;">
+  <button class="close-button" style="float: right";><i class="bi bi-x-lg"></i></button> <!-- Close button inside the sidebar -->
+  <h5 class=" h4">Menu</h5><hr/>
+  <h5  style="font-size: 25px;" class=" text-center h4">sell</h5>
+  <hr/>
+  <a href="/khuram.html" class="about-linkk">
+    <h5 class="">About Us</h5>
+  </a>
+  
+  <h5  class=" ">Find a Store</h5 >
+    <a href="/supportslider.html" class="about-linkk">
+  <h5  class=" ">Support</h5 >
+  </a>
+  <h5  class="">Careers</h5 >
+  <h5  class=" ">  Franchising</h5 >
+  
+  
+  
+  
+  </div>
+  </div>
+  
+  
+  <a href="/index.html" class="about-link uk"><img class="ml-5" src="/image/logo.png" alt="" width="30%"></a>
+              <div class="col text-center">
+                  <h1 class="tit">Quick Cash Leicester</h1>
+              </div>
+              <div class="text-center mr-5 lb">
+                <a href="/singinform.html"  class="about-link">  <img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_user_.png?updatedAt=1703450430632" alt="" width="30px">
+              <h5 class="fs-4">Sign in</h5></a> 
+              </div>
+              
+             
+              
+          </nav>
+      </div>
+        
+        
+        
+        
+        <br><br/>
+            <section class="main pt-5" >
+          <div class="row">
+            <div class="col-md-4 ma">
+              <img src="/image/main.png" alt="" class="img-fluid mt-5">
+          </div>
+          
+<div class="col-md-6 text-center ">
+    
+        <!-- <img src="/image/khuram.png" width="100%" alt="Khuram's Image" style="border: 1px solid #000; border-radius: 5px;"> -->
+        <div id="slider" style="border: #000 solid; border-radius: 5px;">  
+          <div class="slides">  
+            <img src="/image/khuram.png" width="100%" />
+        
+           </div>
+            
+            <div class="slides">  
+              <video src="/image/vedio.mp4" autoplay width="100%" style="width: 100%;" height="200px" >
+          </div>
+            
+            <div class="slides">  
+            <img src="/image/khuram.png" width="100%" />
+          </div> 
+            
+             <div class="slides">  
+                <video src="https://ik.imagekit.io/b6iqka2sz/vedio.mp4?updatedAt=1703162481583" autoplay width="100%" height="200px!important" >
+          </div> 
+            
+         
+            
+            <div id="dot"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+           </div>
+
+          
+          <div class="search-box pt-3">
+            <button class="search-btn"><i class="bi bi-search"></i></button>
+            <input class="search-input rounded-pill bu form-control" type="text" placeholder="What do you want to sell?">
+        </div>
+        
+        <h5>Or find your item from selected categories below</h5>
+        <div class="d-flex gx-5 hh" >
+          <div class="col">
+            <a href="/Playstation4Consolescarde.html">
+              <img src="/image/slider/xbos-removebg-preview.png" class="bordered-image w-100"  alt="Your Image">
+              <h3 style="font-size: 15px; font-weight: bold; color: #000;">Playstation4 Consoles</h3></a>
+          </div>
+          <div class="col">
+            <a href="/Playstation4Consolescarde.html">
+              <img src="/image/slider/radio-removebg-preview.png" class="bordered-image w-100"  alt="Your Image">
+              <h3 style="font-size: 15px; font-weight: bold;color: #000;">Switch Consoles</h3>
+              </a>
+          </div>
+          <div class="col">
+            <a href="/Playstation4Consolescarde.html">
+              <img src="/image/slider/PlayStation-5.png" class="bordered-image w-100 "  alt="Your Image">
+              <h3 style="font-size: 15px; font-weight: bold ; color: #000;">Playstation5 Consoles</h3>
+              </a>
+          </div>
+          <div class="col">
+            <a href="/Playstation4Consolescarde.html">
+              <img src="/image/slider/ppp.png" class="bordered-image w-100"  alt="Your Image">
+              <h3 style="font-size: 15px; font-weight: bold; color: #000;">Xbox Series Consoles</h3>
+              </a>
+          </div>
+          <div class="col">
+            <a href="/AppleiPadcard.html">
+              <img src="/image/slider/STABSAMX716256GBUNLA_l 1.png" class="bordered-image  "  alt="Your Image" style="width: 130px;">
+              <h3 style="font-size: 15px; font-weight: bold; color: #000;">Apple iPad</h3></a>
+          </div>
+          <div class="col">
+            <a href="/iPhones.html">
+              <img src="https://www.pakmobizone.pk/wp-content/uploads/2023/08/Xiaomi-Redmi-Note-12-Mint-Green-1-200x200.png.pagespeed.ce.uhnFO3yAPG.png" class="bordered-image w-100"  alt="Your Image">
+              <h3 style="font-size: 15px; font-weight: bold; color: #000;">Android Phones</h3></a>
+          </div>
+          <div class="col">
+            <a href="/iPhones.html">
+            <img src="/image/slider/applie-removebg-preview.png" class="bordered-image w-100 h-75"  alt="Your Image">
+            <h3 style="font-size: 15px; font-weight: bold; text-decoration: none  !important; color: #000;" class="about-link text-dark" >iPhones</h3>
+          </a>
+        </div>
+        </div>
+                       
+        </div>
+        </div>
+    </section>
+              <!-- ---------------------------------------slider ------------------------------- -->
+<section style="background-color: #000000; ">
+   
+        <h1 style="color: #bcff00;" class="text-center pt-3">Chose from most selling itmes</h1>
+        <div id="carouselExampleControls" class="carousel carousel-dark slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class=" row d-flex justify-content-around gx-3">
+                <div class=" col-md-2 card kh " style="width: 18rem;">
+                  <a href="/modals.html" style="color: #bcff00;">
+              
+                    <img src="/image/slider/applie-removebg-preview.png" class="card-img-top mx-auto d-block mt-4 " style="width: 70%;" alt="...">
+
+                  <div class="card-body">
+                     
+                      <p class="card-text">Apple iPhone 15 128GB Pink, Unlocked A</p>
+                   
+  
+                  </div>
+                  <div class="card-body d-flex mt-4">
+                      <div class="col">
+                  <p class="card-text">CASH</p>
+                  <p class="card-text">CASH</p>
+  
+                  <p class="card-text">VOUCHER</p>
+                  <p class="card-text">£476.00</p>
+              </div>
+              <div class="col d-flex justify-content-end ">
+                <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                </div>
+              </div>
+            </a>
+            </div>
+            <div class="card kh col-md-2 "  >
+              <a href="/NVIDIA GeForce.html" style="color: #bcff00;">
+                <img src="/image/slider/radio-removebg-preview.png" class="card-img-top mx-auto mt-5  d-block mb-5" style="width: 60%;" alt="...">
+                <div class="card-body">
+                    <!-- <h5 class="card-title">Card title</h5> -->
+                    <p class="card-text text-wrap">NVIDIA GeForce RTX 4090 Founders Edition 24GB GDDR6X A</p>
+
+                 
+
+                </div>
+                <div class="card-body d-flex">
+                    <div class="col">
+                <p class="card-text">CASH</p>
+                <p class="card-text">£188.00</p>
+
+                <p class="card-text">VOUCHER</p>
+                <p class="card-text">£508.00</p>
+            </div>
+            <div class="col d-flex justify-content-end ">
+                    <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                    </div>
+                
+                
+                  </div>
+                </a>
+            </div>
+            <div class="card kh col-md-2 " >
+              <a href="/playstation.html" style="color: #bcff00;">
+              <img src="/image/slider/playstation_game-removebg-preview.png" class="card-img-top mx-auto mt-5 d-block  mb-5 " style="width: 60%;" alt="...">
+              <div class="card-body">
+                  <!-- <h5 class="card-title">Card title</h5> -->
+                  <p class="card-text">Playstation 5 Slim  Console, 1TB, White, Boxed</p>
+               
+
+              </div>
+              <div class="card-body d-flex">
+                  <div class="col">
+              <p class="card-text">CASH</p>
+              <p class="card-text">£128.00</p>
+
+              <p class="card-text">VOUCHER</p>
+              <p class="card-text">£458.00</p>
+          </div>
+          <div class="col d-flex justify-content-end ">
+                  <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                  </div>
+              
+              
+              </div>
+              </a>
+          </div>
+          <div class="card kh col-md-2 " >
+            <a href="/SamsungGalaxyTab.html" style="color: #bcff00;">
+            <img src="/image/slider/STABSAMX716256GBUNLA_l 1.png" class="card-img-top mx-auto mt-5 d-block  mb-5" style="width: 70%; ;"  alt="...">
+            <div class="card-body">
+                <!-- <h5 class="card-title">Card title</h5> -->
+                <p class="card-text">Samsung Galaxy Tab S9 256GB 11" (No Pen) - Beige, Unlocked A</p>
+             
+
+            </div>
+            <div class="card-body d-flex">
+                <div class="col">
+            <p class="card-text">CASH</p>
+            <p class="card-text">£168.00</p>
+
+            <p class="card-text">VOUCHER</p>
+            <p class="card-text">£496.00</p>
+        </div>
+        <div class="col d-flex justify-content-end ">
+                <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                </div>
+            
+            
+            </div>
+            </a>
+        </div>
+        <div class="card kh col-md-2  " >
+          <a href="/XboxSeriesConsoles.html" style="color: #bcff00;">
+          <img src="/image/slider/xbos-removebg-preview.png" class="card-img-top mx-auto mt-5  d-block mb-5" style="width: 70%; ;"  alt="...">
+          <div class="card-body">
+              <!-- <h5 class="card-title">Card title</h5> -->
+              <p class="card-text">Xbox Series X Console, 1TB, Black, Boxed</p>
+           
+
+          </div>
+          <div class="card-body d-flex">
+              <div class="col">
+          <p class="card-text">CASH</p>
+          <p class="card-text">£68.00</p>
+
+          <p class="card-text">VOUCHER</p>
+          <p class="card-text">£496.00</p>
+      </div>
+      <div class="col d-flex justify-content-end ">
+              <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+              </div>
+          
+          
+          </div>
+          </a>
+      </div>
+      
+              </div>
+            </div>
+
+            <!-- ----------------------------------------second-------------------- -->
+            <div class="carousel-item gx-5">
+              <div class=" row d-flex justify-content-around gx-3">
+                <div class="card kh col-md-2" >
+                  <a href="/Watch Series.html" style="color: #bcff00;">
+                  <img src="/image/slider/watch-removebg-preview.png" class="card-img-top mx-auto d-block mt-3 mb-5 " style="width: 80%;" alt="...">
+                  <div class="card-body">
+                     
+                      <p class="card-text">Watch Series 9 (GPS) NO STRAP, Midnight Aluminium, 41mm, A</p>
+                   
+  
+                  </div>
+                  <div class="card-body d-flex">
+                      <div class="col">
+                  <p class="card-text">CASH</p>
+                  <p class="card-text">£198.00</p>
+  
+                  <p class="card-text">VOUCHER</p>
+                  <p class="card-text">£228.00</p>
+              </div>
+              <div class="col d-flex justify-content-end ">
+                <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                </div>
+              </div>
+                  </a>
+            </div>
+              <div class="card kh col-md-2 "  >
+                <a href="/playstation.html" style="color: #bcff00;">
+                <img src="/image/slider/Playstation Portal Remote Player, Boxed.png" class="card-img-top d-block mx-auto mb-4 "  alt="...">
+                <div class="card-body">
+                    <!-- <h5 class="card-title">Card title</h5> -->
+                    <p class="card-text text-wrap">Playstation Portal Remote Player, Boxed</p>
+
+                 
+
+                </div>
+                <div class="card-body d-flex">
+                    <div class="col">
+                <p class="card-text">CASH</p>
+                <p class="card-text">£156.00</p>
+
+                <p class="card-text">VOUCHER</p>
+                <p class="card-text">£180.00</p>
+            </div>
+            <div class="col d-flex justify-content-end ">
+                    <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                    </div>
+                
+                
+                </div>
+                </a>
+            </div>
+            <div class="card kh col-md-2" >
+              <a href="/cox.html" style="color: #bcff00;">
+              <img src="/image/slider/cox.png" class="card-img-top mx-auto mt-5 d-block mb-5" style="width: 80%;" alt="...">
+              <div class="card-body">
+                  <!-- <h5 class="card-title">Card title</h5> -->
+                  <p class="card-text">Avatar: Frontiers of Pandora (No DLC)</p>
+               
+
+              </div>
+              <div class="card-body d-flex">
+                  <div class="col">
+              <p class="card-text">CASH</p>
+              <p class="card-text">£25.00</p>
+
+              <p class="card-text">VOUCHER</p>
+              <p class="card-text">£36.00</p>
+          </div>
+          <div class="col d-flex justify-content-end ">
+                  <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                  </div>
+              
+              
+              </div>
+              </a>
+          </div>
+          <div class="card kh col-md-2" >
+            <a href="/SamsungGalaxZ.html" style="color: #bcff00;">
+            <img src="/image/slider/samsung-galaxy-z-fold-5-icy-blue-removebg-preview.png" class="card-img-top mx-auto mt-3 d-block  mb-3"   alt="...">
+            <div class="card-body">
+                <p class="card-text">Samsung Galaxy Z Fold5 1TB Cream, Unlocked A</p>
+             
+
+            </div>
+            <div class="card-body d-flex">
+                <div class="col">
+            <p class="card-text">CASH</p>
+            <p class="card-text">£652.00</p>
+
+            <p class="card-text">VOUCHER</p>
+            <p class="card-text">£816.00</p>
+        </div>
+        <div class="col d-flex justify-content-end ">
+                <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+                </div>
+            
+            
+            </div>
+            </a>
+        </div>
+        <div class="card kh col-md-2" >
+          <a href="/zSamsungGalaxy.html" style="color: #bcff00;">
+          <img src="/image/slider/zSamsung-Galaxy-Z-Flip-5-removebg-preview.png" class="card-img-top d-block mx-auto mt-5  " style="width: 70%; ;"  alt="...">
+          <div class="card-body">
+              <p class="card-text">Samsung Galaxy Z Flip5 512GB Cream, Unlocked A</p>
+           
+
+          </div>
+          <div class="card-body d-flex">
+              <div class="col">
+          <p class="card-text">CASH</p>
+          <p class="card-text">£297.00</p>
+
+          <p class="card-text">VOUCHER</p>
+          <p class="card-text">£372.00</p>
+      </div>
+      <div class="col d-flex justify-content-end ">
+              <img src="/image/icon.png" alt="" style="display: block; margin: auto;">
+              </div>
+          
+          
+          </div>
+          </a>
+      </div>
+      
+              </div>
+            </div>
+          
+        </div>
+        <div class="section pt-3" style="background-color: #000;height: 15vh;">
+           <div class="carousel-controls " >
+            <button class="carousel-control-prev rounded-pill " type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev" style="background-color: #bcff00;">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+          </button>
+          
+                    <button class="carousel-control-next rounded-pill " type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next" style="background-color: #bcff00;">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+              </div> 
+            </div>
+
+
+    
+    </section>
+
+<div class="" style=" background-color: #000;">
+    <!-- ----------------------------------------footer--------------------------------------- -->
+    <footer class="bg-body-tertiary    container text-lg-start" style="color: #bcff00;border-top: #bcff00 solid; border-bottom: #bcff00 solid;">
+      <!-- Grid container -->
+      <div class="container p-4">
+        <!--Grid row-->
+        <div class="row">
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0" >
+            <h5 class="text-uppercase">About</h5>
+    
+            <ul class="list-unstyled mb-0" >
+              <li>
+                <a href="/khuram.html" style="color: #bcff00;" > About Us  </a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;" >Sell an item</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Careers</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Franchising</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">CeX Blog</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Press</a>
+              </li>
+            </ul>
+          </div>
+          <!--Grid column-->
+    
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+            <a href="/supportslider.html" class="about-linkk">
+            <h5 class="text-uppercase mb-0" style="color: #bcff00;">Support</h5>
+            </a>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#!" style="color: #bcff00;">Find a store</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Contact Us</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">FAQ</a>
+              </li>
+             
+            </ul>
+          </div>
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+            <h5 class="text-uppercase">Legal</h5>
+          
+            <ul class="list-unstyled mb-0" style="display: flex; flex-direction: column; justify-content: flex-start;">
+              <li>
+                <a href="#!" style="color: #bcff00;">Terms and Conditions</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Cookies Policy</a>
+              </li>
+              <li>
+                <a href="#!" style="color: #bcff00;">Privacy Policy</a>
+              </li>
+            </ul>
+          </div>
+          
+          
+          <!--Grid column-->
+    
+          <!--Grid column-->
+          <div class="col-lg-3 col-md-6 mb-4 mb-md-0 d-flex justify-content-center align-items-center">
+          
+          
+            <ul class="list-inline social-icons">
+              <li class="list-inline-item">
+                <a href="#!" style="color: #bcff00;">
+                  <img src="https://png.pngtree.com/png-clipart/20230401/original/pngtree-three-dimensional-instagram-icon-png-image_9015419.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+                
+              </li>
+              <li class="list-inline-item">
+                <a href="#!" style="color: #bcff00;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/1024px-2021_Facebook_icon.svg.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#!" style="color: #bcff00;">
+                  <img src="https://cdn-icons-png.flaticon.com/512/4138/4138134.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#!" class="text-body">
+                  <img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_twitter-512.png" alt="" style="width: 30px; height: 30px;">
+                </a>
+              </li>
+            </ul>
+          </div>
+          
+          
+          <!--Grid column-->
+        </div>
+        <!--Grid row-->
+      </div>
+      <!-- Grid container -->
+    
+      <!-- Copyright -->
+      <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+        Designed by Website Access 
+        <a class="text-white" href="https://mdbootstrap.com/" >:  All rights reserved Quick Cash Leicester 2023. ©</a>
+      </div>
+   
+      <!-- Copyright -->
+    </footer>
+    <div class="row justify-content-center">
+      <div class="col-md-2 pb-4">
+          <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+      </div>
+  </div>
+</div>
+    <!-- --------------------------------------------Slider end------------------------------------ -->
+    <!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+<script>
+  $(document).ready(function(){
+    // Toggle the sidebar on button click
+    $(".navbar-toggler").click(function(){
+      $("#navbarToggleExternalContent").collapse('toggle');
+    }); 
+
+    // Close the sidebar when clicking the close button inside
+    $(".close-button").click(function(){
+      $("#navbarToggleExternalContent").collapse('hide');
+    });
+
+    // Close the sidebar when clicking anywhere outside the sidebar
+    $(document).on('click', function(e) {
+      if (!$(e.target).closest('#navbarToggleExternalContent').length &&
+          !$(e.target).is('.navbar-toggler')) {
+        $('#navbarToggleExternalContent').collapse('hide');
+      }
+    });
+
+    // Prevent closing the sidebar when clicked inside
+    $('#navbarToggleExternalContent').on('click', function(e) {
+      e.stopPropagation();
+    });
+  });
+</script>
+<script>
+  var index = 0;
+var slides = document.querySelectorAll(".slides");
+var dot = document.querySelectorAll(".dot");
+
+function changeSlide(){
+
+  if(index<0){
+    index = slides.length-1;
+  }
+  
+  if(index>slides.length-1){
+    index = 0;
+  }
+  
+  for(let i=0;i<slides.length;i++){
+    slides[i].style.display = "none";
+    dot[i].classList.remove("active");
+  }
+  
+  slides[index].style.display= "block";
+  dot[index].classList.add("active");
+  
+  index++;
+  
+  setTimeout(changeSlide,4000);
+  
+}
+
+changeSlide();
+</script>
+</body>
+</html>

@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<style>
+    /* Imports */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500&display=swap');
+
+/* Define variables */
+:root
+{
+  --main-col:#000000;
+}
+
+/* Change selection Color */
+::selection {
+  color: #BCFF00;
+  background: var(--main-col);
+}
+
+/* Remove margins and paddings on every element initally */
+*
+{
+  margin:0px;
+  padding:0px;
+}
+
+/* .sidebar
+{
+  height:100vh;
+  width:250px;
+  background-color:#252627;
+} */
+.card{
+    border: 2px solid #BCFF00;
+     background-color: #000000; border-radius: 10px;
+}
+.menu{
+  user-select: none;
+  display:flex;
+  justify-content:space-around;
+  width:250px;
+  height:40px;
+  display:flex;
+  align-items:center;
+  color:#252627;
+  background: #BCFF00;
+
+  transition-duration:0.3s;
+}
+
+.menu:hover
+{
+  background-color:var(--main-col);
+  color: #BCFF00;
+  cursor:pointer;
+}
+
+
+
+
+/* Container for all Pages */
+.allpage
+{
+  display:flex;
+}
+
+/* Container for single page */
+.page
+{
+  width: calc(100% - 250px);
+  padding:50px;
+  animation: fadein 0.3s 1 ease-out;
+}
+
+/* Style for permalinks */
+a
+{
+  color:var(--main-col);
+}
+.card-title {
+    background-color: #BCFF00;
+}
+/* Fade in animation */
+@keyframes fadein{
+  from{
+    transform: translateY(20px);
+    opacity:0;
+  }
+  to
+  {
+    transform: translateY(0px);
+  }
+}
+
+/* Add margin to every element in a page */
+.page * {
+  /* margin: 10px; */
+  padding-top: 0; /* Remove padding on the top side */
+}
+
+
+.menu *
+{
+ 
+  transform: translateX(0px);
+  transition-duration:0.3s;
+}
+
+/* Translate the menu text to the right on hover */
+.menu:hover > *
+{
+ transition-duration:0.3s;
+ transform: translateX(20px);
+}
+
+/* Disable and enable arrow on hover */
+.menu > i
+{
+  opacity:0;
+}
+
+.menu:hover > i
+{
+  opacity:1;
+}
+/* Translate the arrow logo right on click */
+.menu:active > i
+{
+  margin-left: 10px;
+}
+.paragraph{
+    color: #BCFF00;
+}
+
+
+body
+{
+    /*   Add imported font */
+   font-family: 'DM Sans', sans-serif;
+  
+  /*   Set colors for checkboxes, inputs, etc */
+  accent-color:var(--main-col);
+}
+.buy{
+    color: #bcff00;
+    background-color: #000000;
+  }
+
+/* Style for website title */
+.title
+{
+  user-select: none;
+  color:white;
+  padding:20px;
+}
+.navbar{
+        background-color: #bcff00;
+    }
+    .about-link h5 {
+  text-decoration: none !important;
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+.about-linkk h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+
+.about-linkk:hover h5 {
+  color: #bcff00; /* Change background color on hover */
+}
+@media only screen and (max-width: 600px) {
+  .image-container {
+    /* Adjust styles for smaller screens */
+    max-width: 100%; /* Optionally, limit the container's width on small screens */
+  }
+  .allpage{
+  display: inline;
+}
+  .image-container img {
+    /* Adjust image styles for smaller screens */
+    /* For example, you could remove the inline styles here if needed */
+    max-width: 100%;
+    height: auto;
+  }
+  /* Additional responsive styles as needed */
+}
+</style>
+<body >
+    <!-- --------------------------NAVBAR-------------------- -->
+ <div class="fixed-top ">
+     
+        <nav class="navbar navbar-dark  justify-content-start ">
+           <!-- Button with custom icon -->
+<!-- Button to toggle the sidebar -->
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+ <span><img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_hamburger%20button_.png?updatedAt=1703450312673" alt=""></span>
+</button>
+
+<!-- Collapsible sidebar content -->
+<div class="collapse  " id="navbarToggleExternalContent" >
+  <div class=" p-4 position-fixed" style="left: 0; top: 0; bottom: 0; width: 300px;background-color: #ffffff; color: #000000; height: 66vh; border-radius: 5px;">
+    <button class="close-button" style="float: right";><i class="bi bi-x-lg"></i></button> <!-- Close button inside the sidebar -->
+    <h5 class=" h4">Menu</h5><hr/>
+    <h5  style="font-size: 25px;" class=" text-center h4">sell</h5>
+    <hr/>
+    <a href="/qcl.html" class="about-linkk">
+      <h5 class="">About Us</h5>
+    </a>
+    
+    <h5  class=" ">Find a Store</h5 >
+
+    <h5  class=" ">Support</h5 >
+    <h5  class="">Careers</h5 >
+    <h5  class=" ">  Franchising</h5 >
+
+
+
+
+  </div>
+</div>
+
+
+<a href="/index.html" class="about-link"><img class="ml-5" src="/image/logo.png" alt="" width="30%"></a>
+                <div class="col text-center">
+                    <h1>Quick Cash Leicester</h1>
+                </div>
+                <div class="text-center mr-5">
+                  <a href="/singinform.html"  class="about-link">  <img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_user_.png?updatedAt=1703450430632" alt="" width="30px">
+                <h5 class="fs-1">Sign in</h5></a> 
+                </div>
+                
+                <button type="button" class="btn buy  rounded-pill" data-toggle="button" aria-pressed="false">
+                    Buy from QCL
+                </button>
+                
+            </nav>
+        </div><br><br/>
+<br/>
+<!-- ------------------------------- -->
+<section style="background-color: #000000;">
+    
+<div class="allpage ml-4 " >
+    
+  <div id="sidebar" class="sidebar ">
+  <h1 class="title " style="background-color: #BCFF00 ; color: black; " >About Us</h1>
+</div>
+
+<div id="home" class="page " >
+  <!-- <h1>What is QCL?</h1> -->
+  <h1 class=" paragraph">What is QCL?</h1>
+ <img src="/image/main.png" alt="" width="100%" height="500vh"><br/><br/><br/>
+ <div class="card-deck">
+    <div class="card" >
+      <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+      <div class="card-body">
+        <h2 class="card-title text-center rounded" >iPHONE 13 Pro Max</h2>
+        <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+      </div>
+      
+    </div>
+    <div class="card" >
+        <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+        <div class="card-body">
+          <h2 class="card-title text-center rounded" >iPHONE 13 Pro Max</h2>
+          <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+        </div>
+        
+      </div>
+      <div class="card" >
+        <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+        <div class="card-body">
+          <h2 class="card-title text-center rounded" >iPHONE 13 Pro Max</h2>
+          <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+        </div>
+        
+      </div>
+      
+  </div><br/><br/>
+<!-- --------------------------------second card----------------------- -->
+<div class="card-deck">
+    <div class="card" >
+      <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+      <div class="card-body">
+        <h2 class="card-title text-center rounded" >iPHONE 13 Pro Max</h2>
+        <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+      </div>
+      
+    </div>
+    <div class="card" >
+        <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+        <div class="card-body">
+          <h2 class="card-title text-center rounded" >iPHONE 13 Pro Max</h2>
+          <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+        </div>
+        
+      </div>
+      <div class="card" >
+        <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+        <div class="card-body">
+          <h2 class="card-title text-center rounded" >iPHONE 13 Pro Max</h2>
+          <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+        </div>
+        
+      </div>
+      
+  </div>
+
+</div>
+  
+<div id="settings" class="page">
+
+</div>
+
+
+<div id="SellTech" class="page">
+    <h1>ell Phones</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+  </div>
+
+  <div id="CeXHistory" class="page">
+    <h1>ell Phones</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+    
+  </div>
+
+  <div id="CeXPeople" class="page">
+    <h1>ell Phones</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+  </div>
+
+  <div id="PressClippings" class="page">
+    <h1>Press Clippings</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+  </div>
+
+  <div id="AboutPaul" class="page">
+    <h1>ell Phones</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+  </div>
+
+  <div id="CeXLogos" class="page">
+    <h1>CeX Logos</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+  </div>
+
+  <div id="GenderPayGap" class="page">
+    <h1>Gender Pay Gap</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+  </div>
+
+  <div id="ModernSlaveryStatement" class="page">
+    <h1>Modern Slavery Statement</h1>
+    <input type="checkbox">
+        Enable Something
+    </input>
+  </div>
+
+  <div id="OurCOVID-19Response" class="page">
+    <h1>Our COVID-19 Response</h1>
+    <input type="checkbox">
+    Our COVID-19 Response
+    </input>
+  </div>
+
+  <div id="CounterfeitProductsPolicy" class="page">
+    <h1>Counterfeit Products Policy</h1>
+    <input type="checkbox">
+    Our COVID-19 Response
+    </input>
+  </div>
+
+<div id="about" class="page">
+  <h1>Sell Games & Consoles</h1>
+  <p>You can modify the menus in the populateMenus() function in the JS code</p>
+  <p>Created by Vardan Petrosyan
+  <a href="https://github.com/Vardan2009">
+     github/Vardan2009
+  </a>
+ </p>
+</div>
+
+</div>
+</section>
+<script>
+    /*
+*   SIDEBAR V2
+*   Written by Vardan Petrosyan
+*   https://github.com/Vardan2009
+*/
+
+// Create Menu Class
+class Menu{
+  //Constructor for Menu class
+  constructor(_name,_activateID,_fa)
+  {
+    this.name = _name;
+    this.activateID = _activateID;
+    this.fa = _fa;
+  }
+  //Return an HTML element representation of the Menu
+  GetHTMLElement = function(){
+      var element = document.createElement("div");
+      element.className = "menu";
+      var p = document.createElement("p");
+    
+      var iT = document.createElement("i");
+      iT.className = this.fa;
+      p.appendChild(iT);
+    
+      p.innerHTML += " " + this.name;
+      var i = document.createElement("i");
+      i.className = "fa-solid fa-arrow-right";
+      element.appendChild(p);
+      element.appendChild(i);
+      return element;
+  };
+}
+
+//Define arrays for menus and pages
+var menus = [];
+var pages = [];
+
+//function for initializing, populating menu and page arrays
+function populateMenus()
+{
+  menus.push(new Menu("What is QCL?","/"));
+  menus.push(new Menu("Sell Phones"));
+  menus.push(new Menu("Sell Games & Consoles"));
+  menus.push(new Menu("Sell Tech","/info/about"));
+  menus.push(new Menu("CeX History"));
+  menus.push(new Menu("CeX People"));
+  menus.push(new Menu("Press Clippings"));
+  menus.push(new Menu("About Paul"));
+  menus.push(new Menu("CeX Logos"));
+  menus.push(new Menu("Gender Pay Gap"));
+  menus.push(new Menu("Modern Slavery Statement"));
+  menus.push(new Menu("Our COVID-19 Response"));
+  menus.push(new Menu("Counterfeit Products Policy"));
+
+
+
+
+  
+
+  pages.push(document.getElementById("home"));
+  pages.push(document.getElementById("settings"));
+  pages.push(document.getElementById("about"));
+  pages.push(document.getElementById("SellTech"));
+  pages.push(document.getElementById("CeXHistory"));
+  pages.push(document.getElementById("PressClippings"));
+  pages.push(document.getElementById("AboutPaul"));
+  pages.push(document.getElementById("CeXLogos"));
+  pages.push(document.getElementById("GenderPayGap"));
+  pages.push(document.getElementById("CeXPeople"));
+  pages.push(document.getElementById("ModernSlaveryStatement"));
+  pages.push(document.getElementById("OurCOVID-19Response"));
+  pages.push(document.getElementById("CounterfeitProductsPolicy"));
+
+
+
+}
+
+//Call functions and open first page
+populateMenus();
+displayUpdatedMenus();
+open(0);
+
+
+//update and render menus
+function displayUpdatedMenus()
+{
+  var sidebarElement = document.getElementById("sidebar");
+  var sidebarMenus = sidebarElement.querySelectorAll(":scope > .menu");
+  for(let i =0;i<sidebarMenus.length;i++)
+  {
+    sidebarMenus[i].remove();
+  }
+  for(let i =0;i<menus.length;i++)
+  {
+    var element = menus[i].GetHTMLElement();
+    sidebarElement.appendChild(element);
+    element.addEventListener("click",function(){
+      open(i);
+    });
+  }
+}
+
+
+//function for opening page on menu click
+function open(index)
+{
+    for(let i = 0;i<pages.length;i++)
+    {
+      pages[i].style.display="none";
+    }
+    pages[index].style.display = "block";
+ 
+}
+
+</script>
+<script>
+  $(document).ready(function(){
+    // Toggle the sidebar on button click
+    $(".navbar-toggler").click(function(){
+      $("#navbarToggleExternalContent").collapse('toggle');
+    });
+
+    // Close the sidebar when clicking the close button inside
+    $(".close-button").click(function(){
+      $("#navbarToggleExternalContent").collapse('hide');
+    });
+
+    // Close the sidebar when clicking anywhere outside the sidebar
+    $(document).on('click', function(e) {
+      if (!$(e.target).closest('#navbarToggleExternalContent').length &&
+          !$(e.target).is('.navbar-toggler')) {
+        $('#navbarToggleExternalContent').collapse('hide');
+      }
+    });
+
+    // Prevent closing the sidebar when clicked inside
+    $('#navbarToggleExternalContent').on('click', function(e) {
+      e.stopPropagation();
+    });
+  });
+</script>
+</body>
+</html>

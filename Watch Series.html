@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+</head>
+<style>
+.buy{
+    color: #bcff00;
+    background-color: #000000;
+  }
+
+/* Style for website title */
+.title
+{
+  user-select: none;
+  color:white;
+  padding:20px;
+}  a {
+  text-decoration: none !important; /* Remove underline */
+}
+.navbar{
+        background-color: #bcff00;
+    }
+    .about-link h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+.about-linkk h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+
+.about-linkk:hover h5 {
+  color: #bcff00; /* Change background color on hover */
+}
+/* ---------------- */
+
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+@media (max-width: 576px) {
+    .search-box {
+        margin-left: 0;
+        text-align: center; /* Center-align contents on smaller screens */
+    }
+   .smcarde {
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    /* margin-left: 50px; */
+}
+
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+}
+
+
+/* For screens smaller than 768px (typical phone screens) */
+@media (max-width: 768px) {
+  .upper-section {
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center align items */
+    text-align: center; /* Center text */
+  }
+  
+.ali{
+    justify-content: center !important;
+    align-items: center;
+}
+.leads{
+    width: 100% !important;
+}
+  .mobile-pic {
+    margin-bottom: 20px; /* Add space between the elements */
+  }
+  .leads{
+    width: 10%;
+  }
+
+  .mobile-specs {
+    text-align: center; /* Center text */
+    margin-right: 0; /* Remove right margin */
+  }
+  
+  /* Adjust specific styles as needed for smaller screens */
+  .mobile-pic img {
+    width: 100%; /* Make the image fill its container */
+  }
+}
+@media (max-width: 576px) {
+    .search-box {
+        margin-left: 0;
+        text-align: center; /* Center-align contents on smaller screens */
+    }
+   .smcarde {
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    /* margin-left: 50px; */
+}
+.tit{
+  color: #ffffff;
+font-size: 20px;
+}
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+}
+</style>
+<body>
+  <!-- ------------------------------Navbar  start---------------- -->
+  <div class="fixed-top ">
+     
+    <nav class="navbar navbar-dark   justify-content-start ">
+       <!-- Button with custom icon -->
+<!-- Button to toggle the sidebar -->
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+<span><img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_hamburger%20button_.png?updatedAt=1703450312673" alt=""></span>
+</button>
+
+<!-- Collapsible sidebar content -->
+<div class="collapse  " id="navbarToggleExternalContent" >
+<div class=" p-4 position-fixed" style="left: 0; top: 0; bottom: 0; width: 300px;background-color: #ffffff; color: #000000; height: 66vh; border-radius: 5px;">
+<button class="close-button" style="float: right";><i class="bi bi-x-lg"></i></button> <!-- Close button inside the sidebar -->
+<h5 class=" h4">Menu</h5><hr/>
+<h5  style="font-size: 25px;" class=" text-center h4">sell</h5>
+<hr/>
+<a href="/qcl.html" class="about-linkk">
+  <h5 class="">About Us</h5>
+</a>
+
+<h5  class=" ">Find a Store</h5 >
+
+<h5  class=" ">Support</h5 >
+<h5  class="">Careers</h5 >
+<h5  class=" ">  Franchising</h5 >
+
+
+
+
+</div>
+</div>
+
+
+<a href="/index.html" class="about-link uk"><img 
+    class="ml-5" src="/image/logo.png" alt="" width="30%"></a>
+            <div class="col text-center">
+                <h1 class="tit">Quick Cash Leicester</h1>
+            </div>
+            <div class="text-center mr-5 lb">
+              <a href="/singinform.html"  class="about-link">  <img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_user_.png?updatedAt=1703450430632" alt="" width="30px">
+            <h5 class="fs-4">Sign in</h5></a> 
+            </div>
+            
+           
+            
+        </nav>
+    </div>
+    <br><br/><br/>
+
+    <div style="background-color: #000;"  class="ali">
+        <div class="container">
+            <div class="upper-section text-white py-5 d-flex justify-content-between p-4">
+                <!-- Just Mobile Pic -->
+                <div class="mobile-pic p-5 " style="border: 1px solid #BCFF00; border-radius: 13.794px;">
+                    <img src="/image/slider/watch-removebg-preview.png" width="250px">
+                </div>
+
+                <!-- Specifications -->
+                <div class=" col-md-6 mobile-specs mt-5 me-5">
+                    <p class="small" style="color: #BCFF00;">Apple Watch</p>
+                    <h2 style="color: #BCFF00;">Watch Series 9 (GPS) NO STRAP, Midnight Aluminium, 41mm, A</h2>
+                    <p class="text-dark fw-bold leads ps-3 w-25 my-3"
+                        style="background: #BCFF00; border-radius: 5.808px;">&nbsp;&nbsp;<img src="/image/🦆 icon _heart_.png">
+                        Favourite</p>
+                    <p class="my-3 fw-bold" style="color: #BCFF00;">Tell us more</p>
+                    <div class="cash d-flex justify-content-between" style="color: #BCFF00;">
+                        <p class="leads">Cash</p>
+                        <p class="leads">£198.00</p>
+                    </div>
+                    <div class="voucher d-flex justify-content-between" style="color: #BCFF00;">
+                        <p class="leads">Vouchers</p>
+                        <p class="leads">£228.00</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="color: #BCFF00;">
+
+            <div class="color" style="color: #BCFF00;">
+
+        
+
+                <div class="product-desc">
+                    <h4 class="my-5">Product Description</h4>
+                    <h6 class="fw-bold">Magic at your fingertips</h6>
+                    <p class="leads">Gestures make the Apple Watch Series 9 even easier to use anytime, especially when your hands are full. Just double tap your index finger and thumb together to answer a call, open a notification, play and pause music, and more. Play and pause music while carrying shopping. Answer a call while paddleboarding. Stop a timer while baking a cake. Reply to a message while walking the dog. Check your Smart Stack while holding your toddler.</p>
+
+                    <h6 class="fw-bold">A brilliant breakthrough</h6>
+                    <p class="leads">The incredible display system in the Apple Series 9 boosts the maximum brightness up to 2,000 nits - double Series 8 - so it's easier to read in full sun. It's also better in low-light situations, like a cinema, because it dims to just 1 nit.</p>
+
+                    <h6 class="fw-bold">HomePod control. Watch takes the stage</h6>
+                    <p class="leads">A second-generation Ultra Wideband chip enables the integration with HomePod. When music is playing, the Apple Watch Series 9 opens the Now Playing screen to let you control it. If nothing is playing, the Smart Stack will offer media suggestions to play on HomePod.</p>
+
+                    <h6 class="fw-bold">Your iPhone. Lost and precisely found</h6>
+                    <p class="leads">Also enabled by the second-generation Ultra Wideband chip, precision Finding can now direct you to your iPhone by showing you its approximate distance and direction. And when you get close, haptic feedback, an audible chirp and a visual indicator help you zero in on it.</p>
+
+                    <h6 class="fw-bold">Great insights at a glance
+                    </h6>
+                    <p class="leads">The Apple Watch helps you better understand your mental and physical health. Health data is kept private and secure. And when you're ready to share with a healthcare provider, friends or family members, you're in control.</p>
+
+                    <h6 class="fw-bold">Measure your blood oxygen</h6>
+                    <p class="leads">It's a breathtaking innovation. The remarkable sensor and app in the Apple Watch Series 9 allow you to take on-demand readings of your blood oxygen as well as background readings, day and night.</p>
+
+                    <h6 class="fw-bold">Watches out for your heart</h6>
+                    <p class="leads">The Apple Watch Series 9 is capable of generating an ECG similar to a single-lead electrocardiogram. And with the Heart Rate app, you can get notifications for high and low heart rate as well as an irregular rhythm.</p>
+
+                    <h6 class="fw-bold">Dream machine</h6>
+                    <p class="leads">
+                      The sleep app doesn't just keep track of your time asleep. It shows you how much time you spent in REM, Core or Deep sleep, as well as when you might have woken up.</p>
+
+                    <h6 class="fw-bold">Log your state of mind</h6>
+                    <p class="leads">In the Mindfulness app on the Apple Watch, scroll through engaging visuals to help you select how you're feeling to log your momentary emotions and daily moods. Stay consistent with notifications and complications on your watch fac</p>
+
+                    <h6 class="fw-bold">Everything at the speed of life</h6>
+                    <p class="leads">
+                      The Apple Watch keeps you connected to the people and things that you care about, right from your wrist. And with a mobile plan, you can do it all without your iPhone nearby.</p>
+
+                    <h6 class="fw-bold">The freedom of cellular</h6>
+                    <p class="leads">Leave your wallet in your pocket. Pay instantly from your wrist with Apple Pay.</p>
+
+                    <h6 class="fw-bold">Easy money</h6>
+                    <p class="leads">Take a call from the trail. Return a text on your run. Check a notification in the garden. No phone? No problem.</p>
+
+                    <h6 class="fw-bold">Let your wrist lead you
+                    </h6>
+                    <p class="leads">Let the Maps can provide turn-by-turn directions with haptic feedback. So you'll know exactly where you're going, without looking at your watch.</p>
+
+                    <h6 class="fw-bold">Simply motivating</h6>
+                    <p class="leads">Whatever workout you have in mind, it's sure to be on your wrist and ready with just a tap. See all the metrics you need to keep motivated in customisable views.</p>
+
+                    
+                    <h6 class="fw-bold">Simply motivating</h6>
+                    <p class="leads">Whatever workout you have in mind, it's sure to be on your wrist and ready with just a tap. See all the metrics you need to keep motivated in customisable views.</p>
+
+                    
+                    <h6 class="fw-bold">Squat, spin or stride</h6>
+                    <p class="leads">From strength training and HIIT to Pilates and meditation, the Apple Watch delivers a healthy number of ways to work out - with the metrics you most want to see.</p>
+
+                    
+                    <h6 class="fw-bold">Workout views</h6>
+                    <p class="leads">Take it all in. Go all out. The display lets you see all the metrics you need, including Heart Rate Zones and customised intervals in a single view while you're working out. Just turn the Digital Crown for metrics like Segments and Splits, Elevation and Activity rings.</p>
+
+                    
+                    <h6 class="fw-bold">Live activity
+                    </h6>
+                    <p class="leads">Start a cycling workout from your watch and it will automatically show up as a Live activity on your iPhone. Tap it, and it will take over the entire display, making it easier to see your metrics while on a ride.</p>
+                    
+
+                    <h6 class="fw-bold">Safety
+                    </h6>
+                    <p class="leads">
+                      Whether you fall, are in a car crash, or need help in an emergency, the Apple Watch Series 9 can call for help when you need it.</p>
+
+                    <h6 class="fw-bold">Crash detection
+                    </h6>
+                    <p class="leads">The Apple Watch Series 9 is able to detect if you're in a serious car crash. When a serious crash is detected, it can automatically connect you with emergency services, provide call handlers with your location and notify your emergency contacts.</p>
+
+                    <h6 class="fw-bold">Fall detection
+                    </h6>
+                    <p class="leads">The Apple Watch Series 9 can detect that you've taken a hard fall and connect you with emergency services if you're immobile.</p>
+
+                    <h6 class="fw-bold">Emergency SOS
+                    </h6>
+                    <p class="leads">When you make a call with Emergency SOS, your the Apple Watch calls local emergency services and shares your location. Get help by pressing and holding the side button.</p>
+
+                    <h6 class="fw-bold">Features:
+                    </h6>
+                    <h4 class="fw-bold">Midnight
+                    </h4>
+                    <p class="leads">Aluminium case</p>
+                    <p class="leads">64GB Capacity</p>
+                    <p class="leads">GPS L1, GLONASS, Galileo, QZSS, BeiDou, Compass, Always-on altimeter, Third-generation optical heart rate</p>
+                    <p class="leads">S9 SiP with 64-bit dual-core processor</p>
+                    <p class="leads">Apple W3 wireless chip</p>
+                    <p class="leads">Second-generation Ultra Wideband chip</p>
+                    <p class="leads">4-core Neural Engine</p>
+                    <p class="leads">Side button</p>
+                    <p class="leads">Digital Crown with haptic feedback</p>
+                    <p class="leads">High-g accelerometer up to 256 g-forces with Fall Detection and Crash Detection, High dynamic range gyroscope, Blood oxygen, Double tap gesture, Electrical heart</p>
+                    <p class="leads">High and low heart rate notifications</p>
+                    <p class="leads">Irregular rhythm notification</p>
+                    <p class="leads">Sleep stages</p>
+                    <p class="leads">Mental wellbeing</p>
+                    <p class="leads">Cycle Tracking with retrospective ovulation estimates</p>
+                    <p class="leads">Emergency SOS</p>
+                    <p class="leads">Noise monitoring Backtrack</p>
+                    <p class="leads">Always-On Retina LTPO OLED display (2,000 nits brightness)</p>
+                    <p class="leads">Wi-Fi 4 802.11n</p>
+                    <p class="leads">Bluetooth 5.3</p>
+                    <p class="leads">Second-generation speaker and microphone</p>
+                    <p class="leads">Apple Pay</p>
+                    <p class="leads">41 x 35 x 10.7 mm</p>
+                    <p class="leads">39.1 g</p>
+            </div>
+        </div>
+        <br/><br/>
+    <div class="" style=" background-color: #000;">
+      <!-- ----------------------------------------footer--------------------------------------- -->
+      <footer class="bg-body-tertiary    container text-lg-start" style="color: #bcff00;border-top: #bcff00 solid; border-bottom: #bcff00 solid;">
+        <!-- Grid container -->
+        <div class="container p-4">
+          <!--Grid row-->
+          <div class="row">
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0" >
+              <h5 class="text-uppercase">About</h5>
+      
+              <ul class="list-unstyled mb-0" >
+                <li>
+                  <a href="/khuram.html" style="color: #bcff00;" > About Us  </a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;" >Sell an item</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Careers</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Franchising</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">CeX Blog</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Press</a>
+                </li>
+              </ul>
+            </div>
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-0">Support</h5>
+      
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#!" style="color: #bcff00;">Find a store</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Contact Us</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">FAQ</a>
+                </li>
+               
+              </ul>
+            </div>
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase">Legal</h5>
+            
+              <ul class="list-unstyled mb-0" style="display: flex; flex-direction: column; justify-content: flex-start;">
+                <li>
+                  <a href="#!" style="color: #bcff00;">Terms and Conditions</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Cookies Policy</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Privacy Policy</a>
+                </li>
+              </ul>
+            </div>
+            
+            
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0 d-flex justify-content-center align-items-center">
+            
+            
+              <ul class="list-inline social-icons">
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://png.pngtree.com/png-clipart/20230401/original/pngtree-three-dimensional-instagram-icon-png-image_9015419.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                  
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/1024px-2021_Facebook_icon.svg.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4138/4138134.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" class="text-body">
+                    <img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_twitter-512.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+              </ul>
+            </div>
+            
+            
+            <!--Grid column-->
+          </div>
+          <!--Grid row-->
+        </div>
+        <!-- Grid container -->
+      
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+          Designed by Website Access 
+          <a class="text-white" href="https://mdbootstrap.com/" >:  All rights reserved Quick Cash Leicester 2023. ©</a>
+        </div>
+     
+        <!-- Copyright -->
+      </footer>
+      <div class="row justify-content-center">
+        <div class="col-md-2 pb-4">
+            <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+        </div>
+    </div>
+  </div>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+        <script>
+          $(document).ready(function(){
+            // Toggle the sidebar on button click
+            $(".navbar-toggler").click(function(){
+              $("#navbarToggleExternalContent").collapse('toggle');
+            }); 
+        
+            // Close the sidebar when clicking the close button inside
+            $(".close-button").click(function(){
+              $("#navbarToggleExternalContent").collapse('hide');
+            });
+        
+            // Close the sidebar when clicking anywhere outside the sidebar
+            $(document).on('click', function(e) {
+              if (!$(e.target).closest('#navbarToggleExternalContent').length &&
+                  !$(e.target).is('.navbar-toggler')) {
+                $('#navbarToggleExternalContent').collapse('hide');
+              }
+            });
+        
+            // Prevent closing the sidebar when clicked inside
+            $('#navbarToggleExternalContent').on('click', function(e) {
+              e.stopPropagation();
+            });
+          });
+        </script>
+</body>
+
+</html>

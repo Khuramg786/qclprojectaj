@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+    integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+    integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<style>
+  /* Imports */
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500&display=swap');
+
+  /* Define variables */
+  :root {
+    --main-col: #000000;
+  }
+
+  .card-title {
+    background-color: #BCFF00;
+  }
+
+  .card {
+    border: 2px solid #BCFF00;
+    background-color: #000000;
+    border-radius: 10px;
+  }
+
+  /* Change selection Color */
+  ::selection {
+    color: #BCFF00;
+    background: var(--main-col);
+  }
+
+  .allpage {
+    display: flex;
+  }
+
+  /* Remove margins and paddings on every element initally */
+  * {
+    margin: 0px;
+    padding: 0px;
+  }
+
+  /* .sidebar
+{
+  height:100vh;
+  width:250px;
+  background-color:#252627;
+} */
+
+  .menu {
+    user-select: none;
+    display: flex;
+    justify-content: space-around;
+    width: 250px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    color: #252627;
+    background: #BCFF00;
+
+    transition-duration: 0.3s;
+  }
+
+  .menu:hover {
+    background-color: var(--main-col);
+    color: #BCFF00;
+    cursor: pointer;
+  }
+
+
+
+
+  /* Container for all Pages */
+
+
+  /* Container for single page */
+  .page {
+    width: calc(100% - 250px);
+    padding: 50px;
+    animation: fadein 0.3s 1 ease-out;
+  }
+
+  /* Style for permalinks */
+  a {
+    color: var(--main-col);
+  }
+
+  /* Fade in animation */
+  @keyframes fadein {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    to {
+      transform: translateY(0px);
+    }
+  }
+
+  /* Add margin to every element in a page */
+  .page * {
+    /* margin: 10px; */
+    padding-top: 0;
+    /* Remove padding on the top side */
+  }
+  .ali{
+    height: 430px !important;
+}
+
+  .menu * {
+
+    transform: translateX(0px);
+    transition-duration: 0.3s;
+  }
+
+  /* Translate the menu text to the right on hover */
+  .menu:hover>* {
+    transition-duration: 0.3s;
+    transform: translateX(20px);
+  }
+
+  /* Disable and enable arrow on hover */
+  .menu>i {
+    opacity: 0;
+  }
+
+  /* Regular styles */
+
+  /* Media query for phones */
+  @media only screen and (max-width: 600px) {
+
+    /* Adjust styles for smaller screens */
+    #SellTech {
+      /* For example, you can modify the layout or width of the content */
+      width: 100%;
+      /* Ensure it takes the full width of the screen */
+    }
+
+    #SellTech h1 {
+      /* Adjust heading styles for smaller screens */
+      font-size: 24px;
+      /* Modify font size as needed */
+    }
+
+    #SellTech input[type="checkbox"],
+    #SellTech img {
+      /* Adjust input and image styles for smaller screens */
+      max-width: 100%;
+      height: auto;
+      display: block;
+      /* Ensure they occupy full width available */
+      margin: 10px 0;
+      /* Add some spacing for better visibility */
+    }
+
+    /* Additional responsive styles as needed */
+  }
+/* --------------------------------sell phone----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#settings {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#settings h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#settings input[type="checkbox"],
+#settings img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* -------------------------------qcr------------------ */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#home {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#home h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#home input[type="checkbox"],
+#home img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* ---------------------------game console-------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#about {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#about h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#about input[type="checkbox"],
+#about img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------sellTech---------------------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#SellTech {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#SellTech h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#SellTech input[type="checkbox"],
+#SellTech img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+
+/* --------------------------------sCeXHistory----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#CeXHistory {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#CeXHistory h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#CeXHistory input[type="checkbox"],
+#CeXHistory img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------QCLPeople----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#QCLPeople {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#QCLPeople h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#QCLPeople input[type="checkbox"],
+#QCLPeople img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------PressClippings----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#PressClippings {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#PressClippings h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#PressClippings input[type="checkbox"],
+#PressClippings img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------AboutPaul----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#AboutPaul {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#AboutPaul h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+
+#AboutPaul input[type="checkbox"],
+#AboutPaul img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------CeXLogos----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#CeXLogos {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#CeXLogos h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#CeXLogos input[type="checkbox"],
+#CeXLogos img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------GenderPayGap----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#GenderPayGap {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#GenderPayGap h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#GenderPayGap input[type="checkbox"],
+#GenderPayGap img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------ModernSlaveryStatement----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#ModernSlaveryStatement {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#ModernSlaveryStatement h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#ModernSlaveryStatement input[type="checkbox"],
+#ModernSlaveryStatement img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+/* --------------------------------OurCOVID-19Response----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#OurCOVID-19Response {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#OurCOVID-19Response h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#OurCOVID-19Response input[type="checkbox"],
+#OurCOVID-19Response img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+
+/* --------------------------------CounterfeitProductsPolicy----------------- */
+@media only screen and (max-width: 600px) {
+
+/* Adjust styles for smaller screens */
+#CounterfeitProductsPolicy {
+  /* For example, you can modify the layout or width of the content */
+  width: 100%;
+  /* Ensure it takes the full width of the screen */
+}
+.kh{
+  width: 50%;
+}
+#CounterfeitProductsPolicy h1 {
+  /* Adjust heading styles for smaller screens */
+  font-size: 24px;
+  /* Modify font size as needed */
+}
+.kl{
+  margin-left: auto;
+}
+#CounterfeitProductsPolicy input[type="checkbox"],
+#CounterfeitProductsPolicy img {
+  /* Adjust input and image styles for smaller screens */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  /* Ensure they occupy full width available */
+  margin: 10px 0;
+  /* Add some spacing for better visibility */
+}
+
+/* Additional responsive styles as needed */
+}
+
+.kl{
+  margin-left: 250px;
+}
+  .menu:hover>i {
+    opacity: 1;
+  }
+  
+  /* Translate the arrow logo right on click */
+  .menu:active>i {
+    margin-left: 10px;
+  }
+
+  .paragraph {
+    color: #BCFF00;
+  }
+
+
+  body {
+    /*   Add imported font */
+    font-family: 'DM Sans', sans-serif;
+
+    /*   Set colors for checkboxes, inputs, etc */
+    accent-color: var(--main-col);
+  }
+
+  /* Style for website title */
+  .title {
+    user-select: none;
+    color: white;
+    padding: 20px;
+  }
+
+  .navbar {
+    background-color: #bcff00;
+  }
+
+  .buy {
+    color: #bcff00;
+    background-color: #000000;
+  }
+
+  .khuram {
+    margin-left: 250px !important;
+    margin-top: -570px;
+  }
+
+  /* ------------------------------- */
+  @media (max-width: 576px) {
+    .search-box {
+        margin-left: 0;
+        text-align: center; /* Center-align contents on smaller screens */
+    }
+   .smcarde {
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    /* margin-left: 50px; */
+}
+.tit{
+  color: #ffffff;
+font-size: 20px;
+}
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+}
+
+  @media (max-width: 768px) {
+    .khuram {
+      margin-left: 0 !important;
+      margin-top: 0px;
+    }
+
+    .allpage {
+      margin-top: 60PX;
+    }
+
+    .allpage .about-link {
+      position: static;
+      /* Reset position */
+      margin-left: auto;
+      /* Set margin-left to auto to push to the right */
+      display: block;
+      /* Ensure it's a block-level element */
+      text-align: right;
+      /* Align the content to the right */
+
+    }
+
+    @media (max-width: 576px) {
+    .ml-5-sm {
+      margin-left: 0 !important;
+    }
+    .col-md-12.ml-5 {
+      margin-left: 0 !important;
+    }
+    .img-fluid {
+      width: 100px; /* Adjust image width for smaller screens */
+    }
+    .d-flex.kl {
+      flex-direction: column; /* Stack buttons vertically on smaller screens */
+      align-items: center; /* Center-align buttons */
+    }
+    .btn {
+      margin-bottom: 5px; /* Add margin between buttons */
+    }
+  }
+    .uk {
+      margin-top: -50px;
+      /* Example of setting a negative margin on the top side */
+    }
+
+    .ma {
+      margin-top: 30px;
+    }
+  }
+
+  /* Regular styles */
+
+  /* Media query for phones */
+  @media only screen and (max-width: 600px) {
+    .image-container {
+      /* Adjust styles for smaller screens */
+      max-width: 100%;
+      /* Optionally, limit the container's width on small screens */
+    }
+
+
+    .allpage {
+      display: inline;
+
+    }
+
+    .allpage {
+      width: 80%;
+      /* Set the width of the container */
+      max-width: 1200px;
+      /* Optionally, set a maximum width */
+      margin: 0 auto;
+      /* Center the container horizontally */
+    }
+ 
+
+/* Media query for smaller screens (phones) */
+@media screen and (max-width: 767px) {
+  .btn {
+    width: 100%; /* Take full width on smaller screens */
+    font-size: 20px; /* Adjust font size for smaller screens */
+    /* Any other adjustments for smaller screens */
+  }
+}
+    .image-container img {
+      /* Adjust image styles for smaller screens */
+      /* For example, you could remove the inline styles here if needed */
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Additional responsive styles as needed */
+  }
+/* Default height for the card */
+/* .card {
+  height: 380px;
+} */
+
+/* Media query for phones (adjust the max-width as needed) */
+@media screen and (max-width: 767px) {
+  .card {
+    height: auto; /* or height: unset; to remove the specified height */
+  }
+}
+
+</style>
+
+<body>
+  <!-- --------------------------NAVBAR-------------------- -->
+  <div class="fixed-top ">
+
+    <nav class="navbar navbar-dark  justify-content-start ">
+      <!-- Button with custom icon -->
+      <!-- Button to toggle the sidebar -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent"
+        aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span><img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_hamburger%20button_.png?updatedAt=1703450312673" alt=""></span>
+      </button>
+
+      <!-- Collapsible sidebar content -->
+      <div class="collapse  " id="navbarToggleExternalContent">
+        <div class=" p-4 position-fixed"
+          style="left: 0; top: 0; bottom: 0; width: 300px;background-color: #ffffff; color: #000000; height: 66vh; border-radius: 5px;">
+          <button class="close-button" style="float: right" ;><i class="bi bi-x-lg"></i></button>
+          <!-- Close button inside the sidebar -->
+          <h5 class=" h4">Menu</h5>
+          <hr />
+          <h5 style="font-size: 25px;" class=" text-center h4">sell</h5>
+          <hr />
+          <a href="/qcl.html" class="about-linkk">
+            <h5 class="">About Us</h5>
+          </a>
+
+          <h5 class=" ">Find a Store</h5>
+
+          <h5 class=" ">Support</h5>
+          <h5 class="">Careers</h5>
+          <h5 class=" "> Franchising</h5>
+
+
+
+
+        </div>
+      </div>
+
+
+      <a href="/index.html" class="about-link uk"><img class="ml-5" src="/image/logo.png" alt="" width="30%"></a>
+      <div class="col text-center">
+        <h1 class="tit">Quick Cash Leicester</h1>
+      </div>
+      <div class="text-center mr-5 lb">
+        <a href="/singinform.html" class="about-link"> <img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_user_.png?updatedAt=1703450430632" alt="" width="30px">
+          <h5 class="fs-1">Sign in</h5>
+        </a>
+      </div>
+
+     
+
+    </nav>
+  </div><br><br />
+  <br />
+  <!-- ------------------------------- -->
+  <section style="background-color: #000000;">
+
+    <div class="allpage  ">
+
+      <div id="sidebar" class="sidebar  " styl>
+        <h1 class="title " style="background-color: #BCFF00 ; color: black; ">About Us</h1>
+      </div>
+<!-- ------------------------------QCL--------------------- -->
+      <div id="home" class="page ">
+        <div class="content-wrapper">
+          <h1 style="color: #bcff00;">What is QCL?</h1>
+          <input type="checkbox">
+          <img src="/image/main.png" alt="" style="width: 100%; max-width: 1300px; height: auto; max-height: 500px;">
+        </div>
+        <br /><br /><br />
+        <p class="paragraph ">QCL is the UK’s biggest second-hand electronics and entertainment specialist. You can buy, sell and exchange your games, phones, consoles, laptops, tablets, computers, electronics & gadgets for cash.Starting as a single games and computer specialist shop just off of London’s Tottenham Court Road in 1992, QCL has expanded over 30 years to more than 600 stores worldwide, spanning over 11 countries including the UK, Ireland, Spain, Portugal, Mexico, The Canaries, Malaysia, The Netherlands, Australia, India and Italy. CeX has been serving tech enthusiasts, gamers and geeks the latest and greatest in the world’s tech and gaming - all with a 24 month warranty, for decades.At CeX you can get cash fast for your old phones, games, consoles, laptops, tablets, computers, technology, DVDs, Blu-Rays & gadgets, or get more with a QCL voucher and upgrade your old phones, consoles and laptops for less. With 385+ stores in the UK, you can find your local store here.Upgrade your tech for less by trading your unwanted tech in at QCL, and grabbing yourself that new phone, new games, consoles, laptops and tech. You can shop in-store, online and now you can skip the queues and make sure you reserve your goodies with Click & Collect at QCL.</p>
+  <p class="paragraph ">QCL is the UK’s biggest second-hand electronics and entertainment specialist. You can buy, sell and exchange your games, phones, consoles, laptops, tablets, computers, electronics & gadgets for cash.Starting as a single games and computer specialist shop just off of London’s Tottenham Court Road in 1992, QCL has expanded over 30 years to more than 600 stores worldwide, spanning over 11 countries including the UK, Ireland, Spain, Portugal, Mexico, The Canaries, Malaysia, The Netherlands, Australia, India and Italy. CeX has been serving tech enthusiasts, gamers and geeks the latest and greatest in the world’s tech and gaming - all with a 24 month warranty, for decades.At CeX you can get cash fast for your old phones, games, consoles, laptops, tablets, computers, technology, DVDs, Blu-Rays & gadgets, or get more with a QCL voucher and upgrade your old phones, consoles and laptops for less. With 385+ stores in the UK, you can find your local store here.Upgrade your tech for less by trading your unwanted tech in at QCL, and grabbing yourself that new phone, new games, consoles, laptops and tech. You can shop in-store, online and now you can skip the queues and make sure you reserve your goodies with Click & Collect at QCL</p>
+  <p class="paragraph">CL is the UK’s biggest second-hand electronics and entertainment specialist. You can buy, sell and exchange your games, phones, consoles, laptops, tablets, computers, electronics & gadgets for cash.Starting as a single games and computer specialist shop just off of London’s Tottenham Court Road in 1992, QCL has expanded over 30 years to more than 600 stores worldwide, spanning over 11 countries including the UK, Ireland, Spain, Portugal, Mexico, The Canaries, Malaysia, The Netherlands, Australia, India and Italy. CeX has been serving tech enthusiasts, gamers and geeks the latest and greatest in the world’s tech and gaming - all with a 24 month warranty, for decades.At CeX you can get cash fast for your old phones, games, consoles, laptops, tablets, computers, technology, DVDs, Blu-Rays & gadgets, or get more with a QCL voucher and upgrade your old phones, consoles and laptops for less. With 385+ stores in the UK, you can find your local store here.Upgrade your tech for less by trading your unwanted tech in at QCL, and grabbing yourself that new phone, new games, consoles, laptops and tech. You can shop in-store, online and now you can skip the queues and make sure you reserve your goodies with Click & Collect at QCL.</p>
+  <p class="paragraph">
+    <p class="paragraph">
+        QCL is the UK’s biggest second-hand electronics and entertainment specialist. You can buy, sell and exchange your games, phones, consoles, laptops, tablets, computers, electronics & gadgets for cash.Starting as a single games and computer specialist shop just off of London’s Tottenham Court Road in 1992, QCL has expanded over 30 years to more than 600 stores worldwide, spanning over 11 countries including the UK, Ireland, Spain, Portugal, Mexico, The Canaries, Malaysia, The Netherlands, Australia, India and Italy. CeX has been serving tech enthusiasts, gamers and geeks the latest and greatest in the world’s tech and gaming - all with a 24 month warranty, for decades.At CeX you can get cash fast for your old phones, games, consoles, laptops, tablets, computers, technology, DVDs, Blu-Rays & gadgets, or get more with a QCL voucher and upgrade your old phones, consoles and laptops for less. With 385+ stores in the UK, you can find your local store here.Upgrade your tech for less by trading your unwanted tech in at QCL, and grabbing yourself that new phone, new games, consoles, laptops and tech. You can shop in-store, online and now you can skip the queues and make sure you reserve your goodies with Click & Collect at QCL.
+    </p>
+  </p>
+      </div>
+      <!-- -------------------------------Sell phones------------------------ -->
+
+      <div id="settings" class="page">
+        <div class="content-wrapper">
+          <h1 style="color: #bcff00;">Sell Phones</h1>
+          <input type="checkbox">
+          <img src="/image/main.png" alt="" style="width: 100%; max-width: 1300px; height: auto; max-height: 500px;">
+        </div>
+        <h1 class="pt-3" style="color: #BCFF00;">Wanted: iPhones!</h1>
+        <h6 style="color: #BCFF00;">Get cash for your tech the easy way at CeX. With new iPhones on the way, now is the best time to sell your phone for the best price. Discover the value of your old tech at CeX and get your next phone for less.</h6>
+        
+        <br /><br />
+        <div class="card-deck">
+          <div class="card" >
+            <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+              <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+            </div>
+            
+          </div>
+          <div class="card" >
+              <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            
+        </div><br/><br/>
+        <!-- --------------------------------second card----------------------- -->
+        <div class="card-deck">
+          <div class="card" >
+            <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+            </div>
+            
+          </div>
+          <div class="card" >
+              <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/slider/iphone_13_2-removebg-preview.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >iPHONE 13 Pro Max</h5>
+              </div>
+              
+            </div>
+            
+        </div>
+        <h4 class="pt-4" style="color: #BCFF00;">Join over 2 Million QCL App users today!</h4>
+        <div class="row">
+          <div class="col-12 col-md-4"> <!-- Adjust the column widths as needed -->
+            <button type="button" class="btn btn-lg p-3 ml-4 pt-2 w-100 w-md-25" style="background-color: #BCFF00;">All other iPhones</button>
+          </div>
+        </div>
+      
+      
+      </div>
+
+<!-- --------------------------------sell Tech------------------------ -->
+      <div id="SellTech" class="page">
+        <div class="content-wrapper">
+          <h1 style="color: #BCFF00;">Sell Tech</h1>
+          <input type="checkbox">
+          <img src="/image/main.png" alt="" style="width: 100%; max-width: 1300px; height: auto; max-height: 500px;">
+        </div>
+        <h1 class="pt-3" style="color: #BCFF00;">Sell Tech for CASH</h1>
+        <h6 style="color: #BCFF00;">Don't let your unwanted tech gather dust. Get top cash for it in-store or online today! Click the buttons below to see how much you could get.</h6>
+      <br /><br />
+        <div class="card-deck">
+          <div class="card" >
+            <img class="card-img-top p-5"  src="/image/laptop/1.png" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title text-center rounded p-3" >Apple Laptop</h5>
+              <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+            </div>
+            
+          </div>
+          <div class="card" >
+              <img class="card-img-top p-5"  src="/image/laptop/2.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Apple Desktop</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/laptop/3.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Apple Headphones</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/laptop/4.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Camera Lenses</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            
+        </div><br/><br/>
+        <!-- --------------------------------second card----------------------- -->
+        <div class="card-deck">
+          <div class="card" >
+            <img class="card-img-top p-5"  src="/image/laptop/1.png" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title text-center rounded p-3" >Apple Laptop</h5>
+            </div>
+            
+          </div>
+          <div class="card" >
+              <img class="card-img-top p-5"  src="/image/laptop/2.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Apple Desktop</h5>
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/laptop/3.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Apple Headphones</h5>
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/laptop/4.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Camera Lenses</h5>
+              </div>
+              
+            </div>
+            
+        </div>
+        <h4 class="pt-4" style="color: #BCFF00;">Join over 2 Million QCL App users today!</h4>
+        <div class="row">
+          <div class="col-12 col-md-4"> <!-- Adjust the column widths as needed -->
+            <button type="button" class="btn btn-lg p-3 ml-4 pt-2 w-100 w-md-25" style="background-color: #BCFF00;">All other CASH</button>
+          </div>
+        </div>
+      
+      </div>
+
+<!-- ------------------------------------CeXHistory------------------------------- -->
+      <div id="CeXHistory" class="page">
+        <h1 style="color: #bcff00;">QCL History</h1>
+        <p class="paragraph ">Crumbs. Doesn't time fly? It seems like only yesterday when CeX opened its doors for the first time. From little nippers to the oldest kids in the classroom, the founders still run the show, keeping it fiercely independent, passionately un-corporate, yet always professional. Well, we don't really run the show, we just pretend to; our custies who shop with us and now work with us run the show. Our testers, sales assistants, supervisors and management run this very special show in a very special way.</p>
+        <p class="paragraph ">Humour us, please, while we take a misty-eyed meander down memory lane. Don't worry... we'll spare you the photo album.Started by Robert Dudani (Drinking Buddy), Paul Farrington (Gig Buddy), Hugh Man (Zen Buddy), Charlie Brooker (Cynical Student Type Buddy), Oli Smith (Genius Buddy) and Oliver Ball (The Consigliere).</p>
+        <p class="paragraph">A long, long time ago, in a galaxy far, far away - well, 1992 in London to be exact, as we couldn't find Tatooine - we had three grand in our back pocket and a firm belief that there is a second hand market for computers, gadgets and video games. Increasing obsolescence was rapidly increasing the need to recycle.</p>
+        <p class="paragraph">We also thought that the staff at Rumbelows were crap - we, as custies, wanted to know what we were buying, in ever-increasing technical gadgets and silicon, and ever-increasing catalogues of games and movies.</p>
+          <p class="paragraph">
+            We couldn't afford the most exotic kit or get rid of our old kit. What's a geek to do?
+          </p>
+          <p class="paragraph">
+            We wanted a retailer where one could pick up second hand oldies-but-still-goodies at knockdown prices. And we genuinely all cared about the environment - we're hippies, but dressed unhippyishly stupid as to not admit we like the Grateful Dead, Syd and Led Zeppelin which we know everyone secretly does.
+          </p>
+          <p class="paragraph">
+            We also didn't want a store stuffing rubbish in our faces, a retailer that colluded with software houses and hardware manufacturers to hard flog what they couldn't shift. We would sell everything at the market price, if something doesn't sell, we reduce the price and if it sells too well, we increase the price. Simple market economics.
+          </p>
+          <p class="paragraph">
+            The first CeX (Complete Entertainment Exchange), then known as the easy off the tongue 'Tottenham Court Road Computer Exchange' opened in a small shop at the top of Whitfield Street. Tucked behind the top end of Tottenham Court Road - London's electronics and computer heartland - CeX's mix of cheap second hand games, hard to find Japanese and US imports and computer bits and bobs, soon found a fanatically loyal band of customers dubbed affectionately as custies. Many of these custies have since joined the company as it has blossomed.
+          </p>
+          <p class="paragraph">
+            It became clear that we'd need to open a new store to keep up with demand (and supply). Our Rathbone Place shop opened in 1993 taking over Pilot Software City, a place well known to London based Apple IIe and Atari 800 gamers. CeX took over and concentrated on console gaming - SNES, Neo, Megadrive, Engine and Game Boy, leaving the Whitfield Street branch to focus on the computing side of the geek within. Pilot and CeX has been selling games at this location continuously for over 30 years - the longest-running gaming location in the world? Let us know if you know differently, we'd love to find out.
+          </p>
+          <p class="paragraph">
+            1995 saw a new flagship Computing store slap-bang in the middle of Tottenham Court Road.
+          </p>
+          <p class="paragraph">
+            n 1997 we opened our Birmingham branch, the first outside of London.
+          </p>
+      
+      
+      </div>
+<!-- -------------------------------QCLPeople----------------------- -->
+      <div id="QCLPeople" class="page">
+        <h1 style="color: #BCFF00;"> QCL People</h1>
+        <div class="product-desc" style="color: #bcff00;">
+          <p class="leads">Have you fallen desperately and deeply in love with a CeX employee and want to put a name to the face? Don't worry, it happens all the time*. Use this section find contact details for people in all parts of the CeX empire.
+            *Not strictly true.</p>
+          <h4 class="fw-bold">QCL Executive Board !!!!!</h4>
+          <p class="leads">Oooh. These are the big, scary bosses. They don't have sandwiches for lunch like the rest of us, they eat raw quail eggs and caviar. They don't drink beer, they quaff Chateau Rothschild 1996. If they went to the toilet - which they don't, 'cos they're royal - they'd use £50 notes instead of Andrex.</p>
+          <p class="leads">If you want to spot them when they're out and about, just look for the teams of personal servants, specifically employed to scatter rose petals in front of them wherever they go (a word of warning, though: this can get a bit embarrasing if you ever have to share a tube carriage with one of them).</p>
+
+          <h4 class="fw-bold">QCL Commercial & Strategy</h4>
+          <p class="leads">Not only do these clever souls get hold of all those lovely new games, hardware and DVDs that we sell, they are also responsible for making sure we stay the cheapest, most value-laden place to buy your stuff. Hurrah for them, then.</p>
+
+          <h4 class="fw-bold">
+            Customer Service</h4>
+          <p class="leads">These courteous individuals handle all customer enquiries to CeX. From Ballymena to Wolverhampton, they will deal with all your questions; Sales, Trade-ins, the whole lot. [Go on, give us a shout.](/site/support).</p>
+
+          <h4 class="fw-bold">E-Commerce</h4>
+          <p class="leads">Don't live near CeX, too lazy to travel to one of our stores? No problem! [Get in touch](/site/support), let them do the dirty work for you.</p>
+
+          <h4 class="fw-bold">QCL Accounts</h4>
+          <p class="leads">These are the people who hand out our wages, so they are officially the Best People In The World Ever. They also make lots of risque jokes about double-entry... Accountants find that sort of thing funny, apparently.</p>
+
+          <h4 class="fw-bold">QCL HR</h4>
+          <p class="leads">Fancy working for the funkiest videogames and PC retailer in the whole wide world? These are the people to talk to.</p>
+
+          <h4 class="fw-bold">QCL IT</h4>
+          <p class="leads">
+            Made up from a team of highly evolved beings, the CeX IT team is capable of breaking - and then fixing - computers in ways that mere mortal minds can't even comprehend. If that fails, there's always turning it off and back on again.</p>
+
+          <h4 class="fw-bold">QCL Prevention</h4>
+          <p class="leads">This is our superhero team of health and safety checkers and crime fighters. If anyone is ever daft enough to try and pilfer something from our stores, it'll be CeX Prevention's hands on their shoulder. The would-be criminal will then be subjected to a five-hour lecture on the importance of workplace safety. So, remember kids... crime doesn't pay!</p>
+      </div>
+    
+      </div>
+<!-- ----------------------------PressClippings---------------------------- -->
+      <div id="PressClippings" class="page">
+        <h1 style="color: #BCFF00;">Press Clippings</h1>
+        <div class="card mb-3 ml-5" style="max-width: 1000px; background-color: #BCFF00;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="/image/press clipping/1.png" class="img-fluid rounded-start p-3" style="width: 500px;" alt="...">
+          </div>
+          
+            <div class="col-md-8">
+              <div class="card-body ">
+                <h5 class="card-title pt-5 font-weight-bold">QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon</h5>
+                <p class="card-text mi-3">Friday, 7 Jul 2023</p>
+                <p class="card-text">.‣ QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon ...</p>
+                <button type="button" class="btn  rounded-pill text-white" style="background-color: #000000;">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card mb-3 ml-5" style="max-width: 1000px; background-color: #BCFF00;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="/image/press clipping/2.png" class="img-fluid rounded-start p-3" style="width: 500px;" alt="...">
+          </div>
+          
+            <div class="col-md-8">
+              <div class="card-body ">
+                <h5 class="card-title pt-5 font-weight-bold">QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon</h5>
+                <p class="card-text mi-3">Friday, 7 Jul 2023</p>
+                <p class="card-text">.‣ QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon ...</p>
+                <button type="button" class="btn  rounded-pill text-white" style="background-color: #000000;">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3 ml-5" style="max-width: 1000px; background-color: #BCFF00;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="/image/press clipping/3.png" class="img-fluid rounded-start p-3" style="width: 500px;" alt="...">
+          </div>
+          
+            <div class="col-md-8">
+              <div class="card-body ">
+                <h5 class="card-title pt-5 font-weight-bold">QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon</h5>
+                <p class="card-text mi-3">Friday, 7 Jul 2023</p>
+                <p class="card-text">.‣ QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon ...</p>
+                <button type="button" class="btn  rounded-pill text-white" style="background-color: #000000;">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3 ml-5" style="max-width: 1000px; background-color: #BCFF00;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="/image/press clipping/4.png" class="img-fluid rounded-start p-3" style="width: 500px;" alt="...">
+          </div>
+          
+            <div class="col-md-8">
+              <div class="card-body ">
+                <h5 class="card-title pt-5 font-weight-bold">QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon</h5>
+                <p class="card-text mi-3">Friday, 7 Jul 2023</p>
+                <p class="card-text">.‣ QCL Features on BBC's 'Sort Your Life Out' with Stacey Solomon ...</p>
+                <button type="button" class="btn  rounded-pill text-white" style="background-color: #000000;">Read More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="container">
+          <div class="row justify-content-center">
+              <div class="col-12 col-md-8 text-center">
+                  <button type="button" class="btn btn-lg btn-primary position-relative font-weight-bold  p-2 mb-3 ml-5 " style="background-color: #BCFF00; color: #000000;">
+                      Older Posts
+                      <span class="d-none d-md-inline">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                      <i class="bi bi-chevron-right"></i>
+                  </button>
+              </div>
+          </div>
+      </div>
+      
+      
+      
+      
+       
+      </div>
+<!-- -----------------------------AboutPaul------------------------------ -->
+      <div id="AboutPaul" class="page">
+        <h1 style="color: #bcff00;">About Paul</h1>
+        <p class="paragraph ">Paul Farrington, an experienced diver and one of the Computer Exchange's founding directors, was listed as missing after exploring an underwater wreck near Mullion Island, Cornwall on Monday (1 May 2000).</p>
+        <p class="paragraph ">Paul imbued the Computer Exchange with his spirit. At its inception in 1992 he played a central role in creating its philosophy of free trade in goods for all. His enlightened understanding of human nature and personal warmth informed us all. He will be sorely missed by his many friends at the Computer Exchange.</p>
+        <p class="paragraph">Paul's extraordinary career and farsighted approach to technology and the market place helped us develop our unique way of doing business. As a music journalist, technological pioneer and diver, Paul approached everything with a profound enthusiasm.</p>
+        <p class="paragraph">The Computer Exchange is with his family and many friends in this hour, and offers them all the support at our disposal.</p>
+        <p class="paragraph">It has come to our attention that some of the press reports regarding Paul have been inaccurate. To clarify issues;</p>
+        <ul class="ml-3" style="color: #bcff00;">
+          <li>Paul Farrington is English and was born on 15/2/61.</li>
+          <li>Paul Farrington was a founding Director of Computer Exchange with Robert Dudani</li>
+          <li>Paul Farrington was highly regarded within both the computer and the video game industries</li>
+          <li>He was not married and has no children</li>
+          <li>He gained a Degree in Philosophy</li>
+          <li>Paul Farrington lived in Camden Town, north London</li>
+        </ul>
+        <p class="paragraph">Many thanks to NTK, the weekly IT newsletter, for the following tribute to Paul</p>
+        <p class="paragraph">Paul Farrington, co-founder of the CEX, the Computer Exchange in Tottenham Court Road, disappeared while exploring an underwater wreck off the coast of Cornwall last Tuesday. Anyone who has spent any time at CEX (and especially those who spent the bulk of their teenage years hanging out there) might have guessed that its inspiration came from more than the usual flogging of dodgy second-hand kit</p>
+        <p class="paragraph">The compulsory smoking rules, the bizarrely knowledgeable staff, the eclectic (and tympanum-crunchingly loud) musical choices: Judging from the messages of shock and love we've heard, Paul was a great and unique part of the CEX ambience. "He was a surrogate father to a generation of geeks", said one correspondent. Charlie Brooker writes:</p>
+        <p class="paragraph">One of my enduring memories of Paul is the day I first met him; I'd turned up for my first day at work in the computer department of Music and Video Exchange in Notting Hill, and walked in to find nobody there. I sat behind the counter for about half an hour, not really knowing what to do, and was about to leave when a tall, gangly man wearing pink tights and a fcking fez* stalked in, looked confused for a while, and then asked me who I was and what I was doing there. I really wasn't sure whether to run away or not. I'm glad I didn't. Once you got used to the fact he dressed like a maniac (and I particularly remember an incredible haircut he once had which made him look like a cross between Coolio and an exploding picnic basket), he became an incredibly likeable, inventive, anarchic, and weirdly trustworthy companion. I always looked up to him, even when he convinced me to shave all my hair off apart from one off-centre tuft, and I spent an entire month watching strangers cross the street when they saw me coming.</p>
+        <p class="paragraph">Probably the simplest thing I could say about him is this: that he was easily the coolest person I've ever met, and my head refuses to believe he's gone.</p>
+      
+         
+      
+      </div>
+<!-- ----------------------------------Cexlogos----------------------- -->
+      <div id="CeXLogos" class="page">
+        <h1 style="color: #bcff00;">QCL Logos</h1>
+        <div class="card mb-3 ml-5" style="max-width: 1000px; background-color: #BCFF00;">
+          <div class="row g-0">
+            <div class="col-md-12 ml-5 ml-5-sm"> <!-- Apply .ml-5-sm to override margin for smaller screens -->
+              <h6 class="card-title font-weight-bold pt-2">QCL Logo Rich black CMYK-01.png</h6>
+              <div class="d-flex align-items-center">
+                <img src="/image/logo.png" class="img-fluid rounded-start" style="width: 200px;" alt="...">
+                <div class="d-flex kl" style="background-color: #BCFF00; color: #000000;">
+                  <button type="button" class="btn btn-lg me-2 rounded" style="border: #000000 solid;">Read More</button>
+                  <button type="button" class="btn btn-lg rounded" style="border: #000000 solid;">Download</button>
+                </div>
+              </div>
+              <p class="card-text pt-2">For print CMYK Rich blacks- unsuitable for newsprint</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3 ml-5" style="max-width: 1000px; background-color: #BCFF00;">
+          <div class="row g-0">
+            <div class="col-md-12 ml-5">
+              <h6 class="card-title font-weight-bold pt-2">QCL Logo Rich black CMYK-01.png</h6>
+              <div class="d-flex align-items-center">
+                <img src="/image/logo.png" class="img-fluid rounded-start" style="width: 200px;" alt="...">
+                <div class="d-flex kl" style="background-color: #BCFF00; color: #000000;">
+                  <button type="button" class="btn btn-lg me-2 rounded" style="border: #000000 solid;">Read More</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                  <button type="button" class="btn btn-lg rounded" style="border: #000000 solid;">Download</button>
+              </div>
+              
+              
+            </div>
+              <p class="card-text pt-2">For print CMYK Rich blacks- unsuitable for newsprin</p>
+          </div>
+          
+           
+          </div>
+        </div>
+
+        <div class="card mb-3 ml-5" style="max-width: 1000px; background-color: #BCFF00;">
+          <div class="row g-0">
+            <div class="col-md-12 ml-5">
+              <h6 class="card-title font-weight-bold pt-2">QCL Logo Rich black CMYK-01.png</h6>
+              <div class="d-flex align-items-center">
+                <img src="/image/logo.png" class="img-fluid rounded-start" style="width: 200px;" alt="...">
+                <div class="d-flex kl" style="background-color: #BCFF00; color: #000000;">
+                  <button type="button" class="btn btn-lg me-2 rounded" style="border: #000000 solid;">Read More</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                  <button type="button" class="btn btn-lg rounded" style="border: #000000 solid;">Download</button>
+              </div>
+              
+              
+            </div>
+              <p class="card-text pt-2">For print CMYK Rich blacks- unsuitable for newsprin</p>
+          </div>
+          
+           
+          </div>
+        </div>
+
+      </div>
+<!-- -------------------------GenderPayGap----------------- -->
+      <div id="GenderPayGap" class="page" style="color: #BCFF00;">
+        <h1 >Gender Pay Gap</h1>
+       <p >The reports below sets out our findings and provides some context to explain QCL gender pay gap figures.</p>
+       <p>Download our Gender Pay Gap report 2022 here (pdf)</p>
+       <p>Download our Gender Pay Gap report 2021 here (pdf)</p>
+       <p>Download our Gender Pay Gap report 2020 here (pdf)</p>
+       <p>Download our Gender Pay Gap report 2019 here (pdf)</p>
+       <p>Download our Gender Pay Gap report 2018 here (pdf)</p>
+       <p>Download our Gender Pay Gap report 2017 here (pdf)</p>
+      </div>
+<!-- ----------------------ModernSlaveryStatement--------------------- -->
+      <div id="ModernSlaveryStatement" class="page" style="color: #BCFF00;">
+        <h1>Modern Slavery Statement</h1>
+        <h4>Introduction</h4>
+        <p>This statement is made pursuant to section 54 of the Modern Slavery Act 2015. It constitutes QCL slavery and human trafficking statement for the financial year ended 31 December 2018.</p>
+        <h4>Our Organization</h4>
+        <p>QCL was founded in London in 1992. We have stores in the UK, Spain, Ireland, India, Australia, Portugal, Netherlands, Mexico, Poland and Canarias.</p>
+        <p>We buy, sell and exchange a range of technology and entertainment products including mobile phones, video games, DVDs and Blu-ray movies, computers, digital electronics, TVs and monitors, and music CDs.</p>
+        <p>We have more than 700 stores worldwide and we are growing.</p>
+       <h4>
+        Our Supply Chain</h4>
+        <p>As a second hand trade company our supply chain is the customer. We do however work with third party companies who act as a support service to our needs.</p>
+        <h4>Policies</h4>
+        <p>https://dev-portal.cex.webuy.dev/transfer-group-managerAs an expanding business, we are in the process of reviewing our policies in order to make sure that our third parties understand our expectations with regards to human rights across all areas of our supply chain.</p>
+        <p>QCL actively encourages employees to report any activity that they believe is in breach of company human rights standards, for this we have a whistleblowing procedure in place to report any concerns about the way we and our third parties perform our tasks.</p>
+        <h4>Due Diligence and Risk Assessment</h4>
+        <p>QCL is fortunate that out supply is from the general public, but we still use support services to assist with the day to day running of our business. Many of these parties already have robust Due Diligence measures in place.</p>
+        <p>As part of the ongoing improvement to QCL policies and standards, we are ensuring that we have a more comprehensive approach to risk assessment and identification of risk. In 2018 we made substantial improvements to our compliance department to assist in reviewing policies and procedures belonging to ourselves and to our third parties.</p>
+        <p>Where applicable we visit our third parties to ensure their working conditions, policies and procedures are up to an excellent standard. Given the geographical location of some of our third parties, we are committed to understanding our relationships better by ensuring transparency with strong working contracts.</p>
+        <h4>Measurement of Effectiveness</h4>
+        <p>CEX will continue to monitor our third party support services both existing and new. Should any instances of non-compliance with the Act arise in relation to any of our third parties then this will be reviewed.</p>
+
+      </div>
+<!-- ---------------------------------19Response-------------------------- -->
+      <div id="OurCOVID-19Response" class="page" style="color: #BCFF00;">
+        <h1>How QCL is responding to coronavirus (COVID-19)</h1>
+       <p>As we look to open our stores again to the public we have composed this page to give you an idea of what has changed to ensure we follow government guidelines.</p>
+       <h4>What to expect in our stores to keep you and our staff safe.
+        Social distancing</h4>
+        <p>During our busier times we may limit the amount of customers entering the store, where possible there will be queue guidance outside the store. To help you maintain a distance of two metres from other customers and staff, you'll find floor markings inside our stores to advise social distancing. We've also put up Perspex protector screens at our tills areas to keep our dedicated staff safe.</p>
+        <p>PPE has also been stocked efficiently to ensure that safety options are available.</p>
+        <p>We have also made careful alterations to our stores who operate with the option of using MePOS devices (used for Mobile customer engagement on the shop floor). All stores that have both MePOS and a Till system available will revert to only a Till system being used to assist with the safety of our customers and staff</p>
+        <h4>Contactless payments & Vouchers</h4>
+        <p>We are encouraging you to use contactless card payment where possible. The nationwide limit on contactless card payments has increased from £30 to £45 to reduce physical contact at checkout. We are of course fully honouring any vouchers you have in your possession.</p>
+        <h4>Demoing of an item you wish to buy</h4>
+        <p>Due to social distancing and the necessary changes to have both your safety and our staff's safety in mind, our staff will provide the demos behind the counter and will offer you the opportunity to inspect only once you have purchased. We apologise for the inconvenience this may cause but we hope this does not discourage you from purchasing your goods.</p>
+        <h4>Trading in your goods consideration</h4>
+        <p>We are still accepting your goods for cash or vouchers. What we ask in return is to be considerate in the cleanliness of the item when bringing into store. Where possible, sanitize your items and place in a bag so our staff can take out without any further interaction from yourself. We will, of course, clean the product before placing the item back out for sale.</p>
+        <p>Where at all possible, we encourage you to accept a bank transfer for any exchange for cash. Vouchers will of course still be offered.</p>
+        <h4>Changes to store operating hours</h4>
+        <p>In these unprecedented times, our stores may change their opening hours as they see necessary. We are working hard to reflect these changes as quickly as possible on our store locator but please be aware, information may not be accurate.</p>
+        <p>If you are feeling unwell and have any of the COVID-19 symptoms</p>
+      </div>
+<!-- ---------------------------------------CounterfeitProductsPolicy------------------- -->
+      <div id="CounterfeitProductsPolicy" class="page" style="color: #BCFF00;"> 
+        <h1>Counterfeit Products Policy</h1>
+       <p>We do not buy or sell counterfeit products in CeX in stores or via webuy.com.</p>
+       <h4 class="pt-3">What is the policy?</h4>
+       <p>Counterfeit products are illegal and not allowed on webuy.com or in CeX stores.</p>
+       <h5>Examples include:</h5>
+       <ul class="ml-3">
+        <li>Electronics or accessories that use or bear the brand name, logo, or trademark of a company that didn't manufacture the item.</li>
+        <li>Pirated or fake copies of movies, games or other software.</li>
+       </ul>
+       <p>Activity that doesn't follow CeX’s policy in regards to this may result in the closure of your account in addition to other actions.</p>
+       <h4>Why does CeX have this policy?</h4>
+       <p>To prevent the sale of counterfeit products, which are illegal and may impact on future customers</p>
+      </div>
+<!-- ---------------------------------Sell Games & Consoles--------------------- -->
+      <div id="about" class="page">
+        <div class="content-wrapper">
+          <h1 style="color: #bcff00;">Sell Games & Consoles</h1>
+          <input type="checkbox">
+          <img src="/image/main.png" alt="" style="width: 100%; max-width: 1300px; height: auto; max-height: 500px;">
+        </div>
+        <h1 class="pt-3" style="color: #BCFF00;">Sell Games & Consoles for CASH</h1>
+        <h6 style="color: #BCFF00;">Don’t let your unwanted consoles gather dust. Get top cash for them in-store or online today! Click the buttons below to see how much you could get</h6>
+        <br /><br />
+        <div class="card-deck">
+          <div class="card" >
+            <img class="card-img-top p-5"  src="/image/sell game/1.png" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title text-center rounded p-3" >Switch</h5>
+              <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+            </div>
+            
+          </div>
+          <div class="card" >
+              <img class="card-img-top p-5"  src="/image/sell game/2.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Xbox Series X</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/sell game/3.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Xbox Series S</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/sell game/4.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Wii</h5>
+                <!-- <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+              </div>
+              
+            </div>
+            
+        </div><br/><br/>
+        <!-- --------------------------------second card----------------------- -->
+        <div class="card-deck">
+          <div class="card" >
+            <img class="card-img-top p-5"  src="/image/sell game/1.png" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-title text-center rounded p-3" >Switch</h5>
+            </div>
+            
+          </div>
+          <div class="card" >
+              <img class="card-img-top p-5"  src="/image/sell game/6.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Xbox Series X</h5>
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/sell game/7.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Xbox Series S</h5>
+              </div>
+              
+            </div>
+            <div class="card" >
+              <img class="card-img-top p-5"  src="/image/sell game/8.png" alt="Card image cap">
+              <div class="card-body">
+                <h5 class="card-title text-center rounded p-3" >Wii</h5>
+              </div>
+              
+            </div>
+            
+        </div>
+        <h4 class="pt-4" style="color: #BCFF00;">Join over 2 Million QCL App users today!</h4>
+        <div class="row">
+          <div class="col-12 col-md-4"> <!-- Adjust the column widths as needed -->
+            <button type="button" class="btn btn-lg p-3 ml-4 pt-2 w-100 w-md-25" style="background-color: #BCFF00;">All other Game</button>
+          </div>
+        </div>
+       
+      </div>
+
+    </div>
+    <br/><br/>
+    <div class="row justify-content-center mb-5">
+      <div class="col-md-4">
+          <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+      </div>
+  </div>
+    <div class="" style=" background-color: #000;">
+      <!-- ----------------------------------------footer--------------------------------------- -->
+      <footer class="bg-body-tertiary    container text-lg-start" style="color: #bcff00;border-top: #bcff00 solid; border-bottom: #bcff00 solid;">
+        <!-- Grid container -->
+        <div class="container p-4">
+          <!--Grid row-->
+          <div class="row">
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0" >
+              <h5 class="text-uppercase">About</h5>
+      
+              <ul class="list-unstyled mb-0" >
+                <li>
+                  <a href="/khuram.html" style="color: #bcff00;" > About Us  </a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;" >Sell an item</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Careers</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Franchising</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">CeX Blog</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Press</a>
+                </li>
+              </ul>
+            </div>
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-0">Support</h5>
+      
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#!" style="color: #bcff00;">Find a store</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Contact Us</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">FAQ</a>
+                </li>
+               
+              </ul>
+            </div>
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase">Legal</h5>
+            
+              <ul class="list-unstyled mb-0" style="display: flex; flex-direction: column; justify-content: flex-start;">
+                <li>
+                  <a href="#!" style="color: #bcff00;">Terms and Conditions</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Cookies Policy</a>
+                </li>
+                <li>
+                  <a href="#!" style="color: #bcff00;">Privacy Policy</a>
+                </li>
+              </ul>
+            </div>
+            
+            
+            <!--Grid column-->
+      
+            <!--Grid column-->
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0 d-flex justify-content-center align-items-center">
+            
+            
+              <ul class="list-inline social-icons">
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://png.pngtree.com/png-clipart/20230401/original/pngtree-three-dimensional-instagram-icon-png-image_9015419.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                  
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/1024px-2021_Facebook_icon.svg.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" style="color: #bcff00;">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4138/4138134.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#!" class="text-body">
+                    <img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_twitter-512.png" alt="" style="width: 30px; height: 30px;">
+                  </a>
+                </li>
+              </ul>
+            </div>
+            
+            
+            <!--Grid column-->
+          </div>
+          <!--Grid row-->
+        </div>
+        <!-- Grid container -->
+      
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+          Designed by Website Access 
+          <a class="text-white" href="https://mdbootstrap.com/" >:  All rights reserved Quick Cash Leicester 2023. ©</a>
+        </div>
+     
+        <!-- Copyright -->
+      </footer>
+      <div class="row justify-content-center">
+        <div class="col-md-2 pb-4">
+            <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+        </div>
+    </div>
+  </div>
+  </section>
+  
+  <script>
+    /*
+*   SIDEBAR V2
+*   Written by Vardan Petrosyan
+*   https://github.com/Vardan2009
+*/
+
+    // Create Menu Class
+    class Menu {
+      //Constructor for Menu class
+      constructor(_name, _activateID, _fa) {
+        this.name = _name;
+        this.activateID = _activateID;
+        this.fa = _fa;
+      }
+      //Return an HTML element representation of the Menu
+      GetHTMLElement = function () {
+        var element = document.createElement("div");
+        element.className = "menu";
+        var p = document.createElement("p");
+
+        var iT = document.createElement("i");
+        iT.className = this.fa;
+        p.appendChild(iT);
+
+        p.innerHTML += " " + this.name;
+        var i = document.createElement("i");
+        i.className = "fa-solid fa-arrow-right";
+        element.appendChild(p);
+        element.appendChild(i);
+        return element;
+      };
+    }
+
+    //Define arrays for menus and pages
+    var menus = [];
+    var pages = [];
+
+    //function for initializing, populating menu and page arrays
+    function populateMenus() {
+      menus.push(new Menu("What is QCL?", "/"));
+      menus.push(new Menu("Sell Phones"));
+      menus.push(new Menu("Sell Games & Consoles"));
+      menus.push(new Menu("Sell Tech", "/info/about"));
+      menus.push(new Menu("CeX History"));
+      menus.push(new Menu("QCL People"));
+      menus.push(new Menu("Press Clippings"));
+      menus.push(new Menu("About Paul"));
+      menus.push(new Menu("CeX Logos"));
+      menus.push(new Menu("Gender Pay Gap"));
+      menus.push(new Menu("Modern Slavery Statement"));
+      menus.push(new Menu("Our COVID-19 Response"));
+      menus.push(new Menu("Counterfeit Products Policy"));
+
+
+
+
+
+
+      pages.push(document.getElementById("about"));
+      pages.push(document.getElementById("home"));
+      pages.push(document.getElementById("settings"));
+      pages.push(document.getElementById("SellTech"));
+      pages.push(document.getElementById("CeXHistory"));
+      pages.push(document.getElementById("QCLPeople"));
+      pages.push(document.getElementById("PressClippings"));
+      pages.push(document.getElementById("AboutPaul"));
+      pages.push(document.getElementById("CeXLogos"));
+      pages.push(document.getElementById("GenderPayGap"));
+      pages.push(document.getElementById("ModernSlaveryStatement"));
+      pages.push(document.getElementById("OurCOVID-19Response"));
+      pages.push(document.getElementById("CounterfeitProductsPolicy"));
+      
+      
+
+    }
+
+    //Call functions and open first page
+    populateMenus();
+    displayUpdatedMenus();
+    open(0);
+
+
+    //update and render menus
+    function displayUpdatedMenus() {
+      var sidebarElement = document.getElementById("sidebar");
+      var sidebarMenus = sidebarElement.querySelectorAll(":scope > .menu");
+      for (let i = 0; i < sidebarMenus.length; i++) {
+        sidebarMenus[i].remove();
+      }
+      for (let i = 0; i < menus.length; i++) {
+        var element = menus[i].GetHTMLElement();
+        sidebarElement.appendChild(element);
+        element.addEventListener("click", function () {
+          open(i);
+        });
+      }
+    }
+
+
+    //function for opening page on menu click
+    function open(index) {
+      for (let i = 0; i < pages.length; i++) {
+        pages[i].style.display = "none";
+      }
+      pages[index].style.display = "block";
+
+    }
+
+  </script>
+  <script>
+    $(document).ready(function () {
+      // Toggle the sidebar on button click
+      $(".navbar-toggler").click(function () {
+        $("#navbarToggleExternalContent").collapse('toggle');
+      });
+
+      // Close the sidebar when clicking the close button inside
+      $(".close-button").click(function () {
+        $("#navbarToggleExternalContent").collapse('hide');
+      });
+
+      // Close the sidebar when clicking anywhere outside the sidebar
+      $(document).on('click', function (e) {
+        if (!$(e.target).closest('#navbarToggleExternalContent').length &&
+          !$(e.target).is('.navbar-toggler')) {
+          $('#navbarToggleExternalContent').collapse('hide');
+        }
+      });
+
+      // Prevent closing the sidebar when clicked inside
+      $('#navbarToggleExternalContent').on('click', function (e) {
+        e.stopPropagation();
+      });
+    });
+  </script>
+</body>
+
+</html>

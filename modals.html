@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+</head>
+<style>
+.buy{
+    color: #bcff00;
+    background-color: #000000;
+  }
+
+/* Style for website title */
+.title
+{
+  user-select: none;
+  color:white;
+  padding:20px;
+}  a {
+  text-decoration: none !important; /* Remove underline */
+}
+.navbar{
+        background-color: #bcff00;
+    }
+    .about-link h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+.about-linkk h5 {
+  color: #000; /* Set initial text color */
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+
+.about-linkk:hover h5 {
+  color: #bcff00; /* Change background color on hover */
+}
+/* ---------------- */
+
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+/* For screens smaller than 768px (typical phone screens) */
+@media (max-width: 768px) {
+  .upper-section {
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center align items */
+    text-align: center; /* Center text */
+  }
+  
+.ali{
+    justify-content: center !important;
+    align-items: center;
+}
+.leads{
+    width: 100% !important;
+}
+  .mobile-pic {
+    margin-bottom: 20px; /* Add space between the elements */
+  }
+  .leads{
+    width: 10%;
+  }
+
+  .mobile-specs {
+    text-align: center; /* Center text */
+    margin-right: 0; /* Remove right margin */
+  }
+  
+  /* Adjust specific styles as needed for smaller screens */
+  .mobile-pic img {
+    width: 100%; /* Make the image fill its container */
+  }
+}
+@media (max-width: 576px) {
+    .search-box {
+        margin-left: 0;
+        text-align: center; /* Center-align contents on smaller screens */
+    }
+   .smcarde {
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    /* margin-left: 50px; */
+}
+.tit{
+  color: #ffffff;
+font-size: 20px;
+}
+@media (max-width: 768px) {
+    .about-link  {
+        position: static; /* Reset position */
+        margin-left: auto; /* Set margin-left to auto to push to the right */
+        display: block; /* Ensure it's a block-level element */
+        text-align: right; /* Align the content to the right */
+        
+    }
+   
+    .uk{
+      margin-top: -50px; /* Example of setting a negative margin on the top side */
+    }
+   .ma{
+    margin-top: 30px;
+   }
+}
+
+
+}
+</style>
+<body>
+  <!-- ------------------------------Navbar  start---------------- -->
+  <div class="fixed-top ">
+     
+    <nav class="navbar navbar-dark   justify-content-start ">
+       <!-- Button with custom icon -->
+<!-- Button to toggle the sidebar -->
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+<span><img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_hamburger%20button_.png?updatedAt=1703450312673" alt=""></span>
+</button>
+
+<!-- Collapsible sidebar content -->
+<div class="collapse  " id="navbarToggleExternalContent" >
+<div class=" p-4 position-fixed" style="left: 0; top: 0; bottom: 0; width: 300px;background-color: #ffffff; color: #000000; height: 66vh; border-radius: 5px;">
+<button class="close-button" style="float: right";><i class="bi bi-x-lg"></i></button> <!-- Close button inside the sidebar -->
+<h5 class=" h4">Menu</h5><hr/>
+<h5  style="font-size: 25px;" class=" text-center h4">sell</h5>
+<hr/>
+<a href="/qcl.html" class="about-linkk">
+  <h5 class="">About Us</h5>
+</a>
+
+<h5  class=" ">Find a Store</h5 >
+
+<h5  class=" ">Support</h5 >
+<h5  class="">Careers</h5 >
+<h5  class=" ">  Franchising</h5 >
+
+
+
+
+</div>
+</div>
+
+
+<a href="/index.html" class="about-link uk"><img class="ml-5" src="/image/logo.png" alt="" width="30%"></a>
+            <div class="col text-center">
+                <h1 class="tit">Quick Cash Leicester</h1>
+            </div>
+            <div class="text-center mr-5 lb">
+              <a href="/singinform.html"  class="about-link">  <img src="https://ik.imagekit.io/b6iqka2sz/_%20icon%20_user_.png?updatedAt=1703450430632" alt="" width="30px">
+            <h5 class="fs-4">Sign in</h5></a> 
+            </div>
+            
+           
+            
+        </nav>
+    </div>
+    <br><br/><br/>
+
+    <div style="background-color: #000;"  class="ali">
+        <div class="container">
+            <div class="upper-section text-white py-5 d-flex justify-content-between p-4">
+                <!-- Just Mobile Pic -->
+                <div class="mobile-pic p-5 " style="border: 1px solid #BCFF00; border-radius: 13.794px;">
+                    <img src="/image/applie.png" width="250px">
+                </div>
+
+                <!-- Specifications -->
+                <div class=" col-md-6 mobile-specs mt-5 me-5">
+                    <p class="small" style="color: #BCFF00;">iPhones</p>
+                    <h2 style="color: #BCFF00;">Apple iPhone 15 128GB Pink, Unlocked A</h2>
+                    <p class="text-dark fw-bold leads ps-3 w-25 my-3"
+                        style="background: #BCFF00; border-radius: 5.808px;">&nbsp;&nbsp;<img src="/image/🦆 icon _heart_.png">
+                        Favourite</p>
+                    <p class="my-3 fw-bold" style="color: #BCFF00;">Tell us more</p>
+                    <div class="cash d-flex justify-content-between" style="color: #BCFF00;">
+                        <p class="leads">Cash</p>
+                        <p class="leads">£385.00</p>
+                    </div>
+                    <div class="voucher d-flex justify-content-between" style="color: #BCFF00;">
+                        <p class="leads">Vouchers</p>
+                        <p class="leads">£476.00</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="color: #BCFF00;">
+
+            <div class="color" style="color: #BCFF00;">
+
+                <div class="product-detail-sepcification">
+                    <h4 class="my-5 fw-bold leads">Product Details</h4>
+                    <h4 class="specs">Specification</h4>
+                    <ul class="mt-3">
+                        <li> <span class="fw-bold">Manufacturer:</span> Apple</li>
+                        <li> <span class="fw-bold">Phone Model:</span> Iphone 15</li>
+                        <li> <span class="fw-bold">Network:</span> Unlocked</li>
+                        <li> <span class="fw-bold">Grade:</span> A</li>
+                        <li> <span class="fw-bold">Capacity:</span> 128GB</li>
+                        <li> <span class="fw-bold">Main Colour:</span> Pink</li>
+                        <li> <span class="fw-bold">OS:</span> IOS</li>
+                        <li> <span class="fw-bold">Physical Sim Slots:</span> 1</li>
+                    </ul>
+                </div>
+
+                <div class="product-desc">
+                    <h4 class="my-5">Product Description</h4>
+                    <h6 class="fw-bold">Dynamic Island for when things just pop up</h6>
+                    <p class="leads">Dynamic Island bubbles up alerts and Live Activities - so you don't miss them while
+                        you're doing something else. You can control your music, see who's calling, check your flight
+                        status and so much more.</p>
+
+                    <h6 class="fw-bold">The unique 48MP main camera for breathtaking, smile making picture taking</h6>
+                    <p class="leads">The main camera shoots in super-high resolution. So it's easier to take standout
+                        photos with amazing detail - from snapshots to stunning landscapes.</p>
+
+                    <h6 class="fw-bold">Focus-pocus, magical incredible portraits</h6>
+                    <p class="leads">More detail and richer colour make a dramatic difference in your portraits. And you
+                        can tap to shift the focus between subjects - even after you take the shot. Presto chango.</p>
+
+                    <h6 class="fw-bold">Portrait mode</h6>
+                    <p class="leads">Want to quickly capture the moment before it's gone? You no longer have to switch
+                        to Portrait mode. If your subject is a person, dog or cat, the Apple iPhone 15 automatically
+                        captures depth information. So you can choose to instantly see your photo as a portrait, with an
+                        artful blur effect. Or later in the Photos app.</p>
+
+                    <h6 class="fw-bold">2x Telephoto</h6>
+                    <p class="leads">To frame the perfect portrait.</p>
+
+                    <h6 class="fw-bold">In an emergency, iPhone has your back</h6>
+                    <p class="leads">The Apple iPhone has an Emergency SOS via satellite and Crash Detection, two vital
+                        safety features that have helped save lives.</p>
+                </div>
+
+
+                <h4 class="tech-detail my-5">Technical Details:</h4>
+                <h6 class="fw-bold">Chip:</h6>
+                <li class="leads">A16 Bionic chip</li>
+                <li class="leads">6-core CPU with 2 performance and 4 efficiency cores </li>
+                <li class="leads">5-core GPU </li>
+                <li class="leads">16-core Neural Engine</li>
+
+
+                <h6 class="fw-bold mt-4">Capacity:</h6>
+                <li class="leads">128GB</li>
+                <li class="leads">6GB RAM </li>
+
+                <h6 class="fw-bold mt-4">Display:</h6>
+                <li class="leads">6.1-inch (diagonal) all-screen OLED display</li>
+                <li class="leads">2556 x 1179-pixel resolution at 460 ppi, 2,000,000:1 contrast ratio (typical), Super
+                    Retina XDR display </li>
+                <li class="leads">Dynamic Island, HDR display, True Tone, Wide colour (P3), Haptic Touch, 1,000 nits max
+                    brightness (typical), 1,600 nits peak brightness (HDR), 2,000 nits peak brightness (outdoor),
+                    Fingerprint-resistant oleophobic coating</li>
+                <li class="leads">Support for display of multiple languages and characters simultaneously</li>
+
+                <h6 class="fw-bold mt-4">Camera:</h6>
+                <li class="leads">TrueDepth Camera</li>
+                <div class="ms-4 mt-2">
+                    <li class="leads">12-megapixel photos & 1080p HD video recording at 25 fps, 30 fps or 60 fps </li>
+                    <li class="leads">Retina Flash, ƒ/1.9 aperture, Autofocus with Focus Pixels, Portraits with Focus
+                        and Depth Control</li>
+                    <li class="leads">Portrait Lighting with six effects </li>
+                    <li class="leads">Animoji and Memoji, Smart HDR 5, Auto image stabilisation</li>
+                    <li class="leads">4K video recording at 24 fps, 25 fps, 30 fps or 60 fps, Cinematic mode up to 4K
+                        HDR at 30 fps </li>
+                    <li class="leads">HDR video recording with Dolby Vision up to 4K at 60 fps, Slo-mo video support for
+                        1080p at 120 fps, Cinematic video stabilisation (4K, 1080p and 720p), Time-lapse video with
+                        stabilisation, Night mode Time-lapse, QuickTake video</li>
+                    <li class="leads">Wide colour capture for photos and Live Photos, Burst mode, Lens correction, Deep
+                        Fusion, Photonic Engine, Photographic Styles, Night mode </li>
+                </div>
+
+                <li class="leads mt-3">Video Recording</li>
+                <div class="ms-4 mt-2">
+                    <li class="leads">4K video recording at 24 fps, 25 fps, 30 fps or 60 fps, 1080p HD video recording
+                        at 25 fps, 30 fps or 60 fps, 720p HD video recording at 30 fps</li>
+                    <li class="leads">HDR video recording with Dolby Vision up to 4K at 60 fps, Action mode up to 2.8K
+                        at 60 fps, Cinematic mode up to 4K HDR at 30 fps, Slo-mo video support for 1080p at 120 fps or
+                        240 fps, Time-lapse video with stabilisation </li>
+                    <li class="leads">Sensor-shift optical image stabilisation for video (Main), Digital zoom up to 6x,
+                        Audio zoom, True Tone flash, QuickTake video, Night mode Time-lapse</li>
+                    <li class="leads">Cinematic video stabilisation (4K, 1080p and 720p), Continuous autofocus video
+                    </li>
+                    <li class="leads">Take 8MP still photos while recording 4K video, Playback zoom, Stereo recording,
+                        Video formats recorded: HEVC and H.264</li>
+                </div>
+
+
+                <li class="leads mt-3">Video Recording</li>
+                <div class="ms-4 mt-2">
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+
+                </div>
+
+                <li class="leads mt-3">Video Recording</li>
+                <div class="ms-4 mt-2">
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+
+                </div>
+
+                <li class="leads mt-3">Video Recording</li>
+                <div class="ms-4 mt-2">
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+                    <li class="leads">128GB</li>
+                    <li class="leads">6GB </li>
+
+                </div>
+
+
+
+
+            </div>
+        </div><br/><br/>
+        <div class="" style=" background-color: #000;">
+          <!-- ----------------------------------------footer--------------------------------------- -->
+          <footer class="bg-body-tertiary    container text-lg-start" style="color: #bcff00;border-top: #bcff00 solid; border-bottom: #bcff00 solid;">
+            <!-- Grid container -->
+            <div class="container p-4">
+              <!--Grid row-->
+              <div class="row">
+                <!--Grid column-->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0" >
+                  <h5 class="text-uppercase">About</h5>
+          
+                  <ul class="list-unstyled mb-0" >
+                    <li>
+                      <a href="/khuram.html" style="color: #bcff00;" > About Us  </a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;" >Sell an item</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Careers</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Franchising</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">CeX Blog</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Press</a>
+                    </li>
+                  </ul>
+                </div>
+                <!--Grid column-->
+          
+                <!--Grid column-->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                  <h5 class="text-uppercase mb-0">Support</h5>
+          
+                  <ul class="list-unstyled">
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Find a store</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Contact Us</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">FAQ</a>
+                    </li>
+                   
+                  </ul>
+                </div>
+                <!--Grid column-->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                  <h5 class="text-uppercase">Legal</h5>
+                
+                  <ul class="list-unstyled mb-0" style="display: flex; flex-direction: column; justify-content: flex-start;">
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Terms and Conditions</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Cookies Policy</a>
+                    </li>
+                    <li>
+                      <a href="#!" style="color: #bcff00;">Privacy Policy</a>
+                    </li>
+                  </ul>
+                </div>
+                
+                
+                <!--Grid column-->
+          
+                <!--Grid column-->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0 d-flex justify-content-center align-items-center">
+                
+                
+                  <ul class="list-inline social-icons">
+                    <li class="list-inline-item">
+                      <a href="#!" style="color: #bcff00;">
+                        <img src="https://png.pngtree.com/png-clipart/20230401/original/pngtree-three-dimensional-instagram-icon-png-image_9015419.png" alt="" style="width: 30px; height: 30px;">
+                      </a>
+                      
+                    </li>
+                    <li class="list-inline-item">
+                      <a href="#!" style="color: #bcff00;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/1024px-2021_Facebook_icon.svg.png" alt="" style="width: 30px; height: 30px;">
+                      </a>
+                    </li>
+                    <li class="list-inline-item">
+                      <a href="#!" style="color: #bcff00;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/4138/4138134.png" alt="" style="width: 30px; height: 30px;">
+                      </a>
+                    </li>
+                    <li class="list-inline-item">
+                      <a href="#!" class="text-body">
+                        <img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_twitter-512.png" alt="" style="width: 30px; height: 30px;">
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                
+                
+                <!--Grid column-->
+              </div>
+              <!--Grid row-->
+            </div>
+            <!-- Grid container -->
+          
+            <!-- Copyright -->
+            <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+              Designed by Website Access 
+              <a class="text-white" href="https://mdbootstrap.com/" >:  All rights reserved Quick Cash Leicester 2023. ©</a>
+            </div>
+         
+            <!-- Copyright -->
+          </footer>
+          <div class="row justify-content-center">
+            <div class="col-md-2 pb-4">
+                <img class="img-fluid " src="/image/slider/icon-removebg-preview.png" alt="" >
+            </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+        <script>
+          $(document).ready(function(){
+            // Toggle the sidebar on button click
+            $(".navbar-toggler").click(function(){
+              $("#navbarToggleExternalContent").collapse('toggle');
+            }); 
+        
+            // Close the sidebar when clicking the close button inside
+            $(".close-button").click(function(){
+              $("#navbarToggleExternalContent").collapse('hide');
+            });
+        
+            // Close the sidebar when clicking anywhere outside the sidebar
+            $(document).on('click', function(e) {
+              if (!$(e.target).closest('#navbarToggleExternalContent').length &&
+                  !$(e.target).is('.navbar-toggler')) {
+                $('#navbarToggleExternalContent').collapse('hide');
+              }
+            });
+        
+            // Prevent closing the sidebar when clicked inside
+            $('#navbarToggleExternalContent').on('click', function(e) {
+              e.stopPropagation();
+            });
+          });
+        </script>
+</body>
+
+</html>
